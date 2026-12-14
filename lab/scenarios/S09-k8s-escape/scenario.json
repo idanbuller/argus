@@ -1,0 +1,8 @@
+﻿{
+    "id":  "S09-k8s-escape",
+    "name":  "S09 Kubernetes: service-account abuse, secret read, miner, workload destroyed",
+    "kind":  "cloud",
+    "case_prefix":  "CLOUD-S09-k8s-escape",
+    "scope":  "synthetic cloud log exports",
+    "data":  "*.jsonl"
+}

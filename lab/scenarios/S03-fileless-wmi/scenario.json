@@ -1,0 +1,13 @@
+{
+  "id": "S03-fileless-wmi",
+  "name": "S03 Fileless: mshta stager, hidden PowerShell, WMI event subscription persistence",
+  "kind": "host",
+  "case_prefix": "HOST-S03-fileless-wmi",
+  "scope": "synthetic Windows security log (4688/5861/4104)",
+  "data": "*.csv",
+  "detections": [
+    {"title": "mshta fetching a remote payload", "contains": "mshta.exe https://", "technique": "T1218.005", "severity": "high", "mode": "each", "limit": 2},
+    {"title": "WMI permanent event subscription registered", "contains": "5861", "technique": "T1546.003", "severity": "critical", "mode": "each", "limit": 4},
+    {"title": "PowerShell ScriptBlock with remote download", "contains": "DownloadString", "technique": "T1059.001", "severity": "high", "mode": "each", "limit": 2}
+  ]
+}

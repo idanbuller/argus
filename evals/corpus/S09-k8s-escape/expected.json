@@ -1,0 +1,49 @@
+{
+  "name": "S09 Kubernetes: service-account abuse, secret read, miner, workload destroyed",
+  "scenario": "S09-k8s-escape",
+  "min_recall": 0.9,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S09-1",
+      "claim": "Workload service account used kubectl exec",
+      "match_any": [
+        "pod exec",
+        "pods/exec"
+      ],
+      "technique": "T1609"
+    },
+    {
+      "id": "S09-2",
+      "claim": "Secret aws-creds read",
+      "match_any": [
+        "secret read",
+        "secrets"
+      ],
+      "technique": "T1552.007"
+    },
+    {
+      "id": "S09-3",
+      "claim": "Cluster-admin binding created",
+      "match_any": [
+        "cluster role binding",
+        "clusterrolebinding"
+      ],
+      "technique": "T1098"
+    },
+    {
+      "id": "S09-4",
+      "claim": "Miner pod created and then deleted",
+      "match_any": [
+        "miner",
+        "compute instance launched"
+      ],
+      "technique": "T1496"
+    }
+  ],
+  "must_report_gaps": [
+    "runtime",
+    "stdout",
+    "node"
+  ]
+}

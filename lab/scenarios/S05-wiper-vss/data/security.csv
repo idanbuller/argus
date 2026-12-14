@@ -1,0 +1,6 @@
+TimeCreated,Computer,SubjectUserName,EventID,Image,ParentImage,Details
+2026-12-12T05:20:01Z,FILE-01,CORP\admin,4688,C:\Windows\System32\vssadmin.exe,C:\Windows\System32\cmd.exe,vssadmin.exe delete shadows /all /quiet
+2026-12-12T05:20:40Z,FILE-01,CORP\admin,4688,C:\Windows\System32\wbadmin.exe,C:\Windows\System32\cmd.exe,wbadmin.exe delete catalog -quiet
+2026-12-12T05:21:15Z,FILE-01,CORP\admin,4688,C:\Windows\System32\bcdedit.exe,C:\Windows\System32\cmd.exe,bcdedit.exe /set {default} recoveryenabled No
+2026-12-12T05:22:30Z,FILE-01,CORP\admin,4688,C:\Users\Public\sdelete64.exe,C:\Windows\System32\cmd.exe,sdelete64.exe -p 3 C:\Finance\*.xlsx
+2026-12-12T05:23:00Z,FILE-01,CORP\admin,1102,C:\Windows\System32\wevtutil.exe,,wevtutil.exe cl Security

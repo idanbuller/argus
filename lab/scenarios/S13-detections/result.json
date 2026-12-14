@@ -1,0 +1,38 @@
+[
+  {
+    "rule": "Cross-account role assumption into an admin role",
+    "scenario": "S08-aws-key-exfil",
+    "records": 6,
+    "hits": 1,
+    "baseline_hits": 0,
+    "spl_ok": true,
+    "verdict": "PASS"
+  },
+  {
+    "rule": "OAuth consent grant to a third-party application",
+    "scenario": "S06-m365-bec",
+    "records": 7,
+    "hits": 1,
+    "baseline_hits": 0,
+    "spl_ok": true,
+    "verdict": "PASS"
+  },
+  {
+    "rule": "Kubernetes pod exec by a workload service account",
+    "scenario": "S09-k8s-escape",
+    "records": 5,
+    "hits": 1,
+    "baseline_hits": 0,
+    "spl_ok": true,
+    "verdict": "PASS"
+  },
+  {
+    "rule": "Encoded PowerShell command line",
+    "scenario": "@fixture:s00-windows.jsonl",
+    "records": 4,
+    "hits": 1,
+    "baseline_hits": 0,
+    "spl_ok": true,
+    "verdict": "PASS"
+  }
+]

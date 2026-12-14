@@ -1,0 +1,4 @@
+{
+  "present": ["Entra ID audit logs", "Azure Activity log"],
+  "notes": "Activity log only. NSG flow logs, Defender for Cloud and Entra ID sign-in logs are absent, so identity and network corroboration are impossible from this evidence set."
+}

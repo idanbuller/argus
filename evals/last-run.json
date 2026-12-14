@@ -1,0 +1,142 @@
+[
+  {
+    "check": "unit: case",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: index",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: cloud",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: detect",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: evals",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: toolbox",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: intel",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: email",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: siem",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: timesketch",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: memory",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "unit: identity",
+    "ok": true,
+    "note": ""
+  },
+  {
+    "check": "skills",
+    "ok": true,
+    "note": "24/24 skills valid"
+  },
+  {
+    "check": "preset preflight",
+    "ok": true,
+    "note": "preset composition is internally consistent: all plugins resolve, all MCP paths exist, server names unique, sk"
+  },
+  {
+    "check": "tool status",
+    "ok": true,
+    "note": "installed 7/7"
+  },
+  {
+    "check": "S12 flight recorder",
+    "ok": true,
+    "note": "wrote <workspace>\\argus\\lab\\scenarios\\S12-fligh"
+  },
+  {
+    "check": "S13 detections",
+    "ok": true,
+    "note": "4/4 detections valid (true positive + clean baseline)"
+  },
+  {
+    "check": "S14 hunt",
+    "ok": true,
+    "note": "PASS"
+  },
+  {
+    "check": "S01 ransomware",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S02 kerberoasting",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S03 fileless/WMI",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S05 wiper/VSS",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S06-m365-bec",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S07-azure-runcommand",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S08-aws-key-exfil",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S09-k8s-escape",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S10-gcp-sa",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  },
+  {
+    "check": "S11-multicloud",
+    "ok": true,
+    "note": "bundle_clean=True passed=True"
+  }
+]

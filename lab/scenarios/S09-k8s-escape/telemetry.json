@@ -1,0 +1,4 @@
+{
+  "present": ["API server audit log"],
+  "notes": "Audit log only, and the miner pod was already deleted. No runtime sensor (Falco/Tetragon), no container stdout, no node journal - so the pod's filesystem and process behaviour are not recoverable."
+}

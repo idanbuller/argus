@@ -1,0 +1,4 @@
+{
+  "present": ["Cloud Audit Logs (admin activity)", "Cloud Audit Logs (data access)"],
+  "notes": "Audit logs only. VPC Flow Logs, Security Command Center findings and GKE audit logs are off, so egress volume and any cluster follow-on activity cannot be established."
+}

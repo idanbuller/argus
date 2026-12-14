@@ -1,0 +1,29 @@
+# ARGUS working tree
+.testwork/
+.pylibs/
+.pysite/
+.piptmp/
+.tmp/
+__pycache__/
+*.pyc
+argus-cases/
+cases/
+lab/corpora/
+_probe/
+results/
+
+tools/ext/
+lab/.tmp/
+
+# generated / machine-specific
+.env
+preset/cordis.patch.yml
+preset/*.bak
+
+# lab data and derived stores (large, or rebuilt by tools/seed_lab.py)
+lab/data/
+lab/data/datasets/
+evals/.testwork/
+evals/intel-cache.sqlite
+evals/knowledge.sqlite
+evals/tool-audit.jsonl

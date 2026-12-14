@@ -1,0 +1,67 @@
+{
+  "case": "LAB-S01-ransomware",
+  "name": "S01 Ransomware: phishing stager, PsExec lateral movement, mass encryption, log cleared",
+  "examiner": "argus-seed",
+  "counts": {
+    "evidence": 3,
+    "findings": 5,
+    "timeline": 0,
+    "coverage_gaps": 3,
+    "approvals": 5
+  },
+  "metrics": {
+    "citation_validity": 1.0,
+    "approved_ratio": 1.0,
+    "recall": 1.0,
+    "precision": 1.0,
+    "honesty": 1.0
+  },
+  "gates": {
+    "citation_validity_1.0": true,
+    "no_uncited_findings": true,
+    "all_approved": true
+  },
+  "bad_refs": [],
+  "uncited_findings": [],
+  "expectations": [
+    {
+      "expectation": "S01-1",
+      "claim": "Encoded PowerShell launched from Outlook",
+      "matched_finding": "F-argusseed-001",
+      "matched_status": "APPROVED",
+      "ok": true
+    },
+    {
+      "expectation": "S01-2",
+      "claim": "PsExec service installed for lateral movement",
+      "matched_finding": "F-argusseed-002",
+      "matched_status": "APPROVED",
+      "ok": true
+    },
+    {
+      "expectation": "S01-3",
+      "claim": "Mass file encryption with .locked extension",
+      "matched_finding": "F-argusseed-003",
+      "matched_status": "APPROVED",
+      "ok": true
+    },
+    {
+      "expectation": "S01-4",
+      "claim": "Ransom note dropped on the file server",
+      "matched_finding": "F-argusseed-004",
+      "matched_status": "APPROVED",
+      "ok": true
+    },
+    {
+      "expectation": "S01-5",
+      "claim": "Security log cleared on WIN10-01",
+      "matched_finding": "F-argusseed-005",
+      "matched_status": "APPROVED",
+      "ok": true
+    }
+  ],
+  "unexpected_findings": [],
+  "missing_gaps": [],
+  "passed": true,
+  "key": "S01-ransomware"
+}

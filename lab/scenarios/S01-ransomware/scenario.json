@@ -1,0 +1,15 @@
+{
+  "id": "S01-ransomware",
+  "name": "S01 Ransomware: phishing stager, PsExec lateral movement, mass encryption, log cleared",
+  "kind": "host",
+  "case_prefix": "HOST-S01-ransomware",
+  "scope": "synthetic host artefacts (CSV exports)",
+  "data": "*.csv",
+  "detections": [
+    {"title": "Encoded PowerShell execution", "contains": "-enc", "technique": "T1059.001", "severity": "high", "mode": "each", "limit": 3},
+    {"title": "Service installed for lateral movement (PsExec)", "contains": "7045", "technique": "T1569.002", "severity": "critical", "mode": "each", "limit": 3},
+    {"title": "Mass file encryption (.locked extension)", "contains": ".locked", "technique": "T1486", "severity": "critical", "mode": "count", "limit": 500},
+    {"title": "Ransom note dropped on the file server", "note_glob": "*NOTE*.txt", "technique": "T1486", "severity": "high", "mode": "note"},
+    {"title": "Security event log cleared", "contains": "1102", "technique": "T1070.001", "severity": "critical", "mode": "each", "limit": 2}
+  ]
+}

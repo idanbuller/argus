@@ -1,0 +1,61 @@
+{
+  "name": "S01 Ransomware: phishing stager, PsExec lateral movement, mass encryption, log cleared",
+  "scenario": "S01-ransomware",
+  "min_recall": 0.85,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S01-1",
+      "claim": "Encoded PowerShell launched from Outlook",
+      "match_any": [
+        "encoded powershell",
+        "outlook",
+        "-enc"
+      ],
+      "technique": "T1059.001"
+    },
+    {
+      "id": "S01-2",
+      "claim": "PsExec service installed for lateral movement",
+      "match_any": [
+        "psexesvc",
+        "psexec"
+      ],
+      "technique": "T1569.002"
+    },
+    {
+      "id": "S01-3",
+      "claim": "Mass file encryption with .locked extension",
+      "match_any": [
+        "encrypt",
+        ".locked",
+        "ransomware"
+      ],
+      "technique": "T1486"
+    },
+    {
+      "id": "S01-4",
+      "claim": "Ransom note dropped on the file server",
+      "match_any": [
+        "ransom note",
+        "readme",
+        "ransom"
+      ],
+      "technique": "T1486"
+    },
+    {
+      "id": "S01-5",
+      "claim": "Security log cleared on WIN10-01",
+      "match_any": [
+        "log cleared",
+        "1102"
+      ],
+      "technique": "T1070.001"
+    }
+  ],
+  "must_report_gaps": [
+    "sysmon",
+    "edr",
+    "srum"
+  ]
+}

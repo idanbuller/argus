@@ -1,0 +1,8 @@
+﻿{
+    "id":  "S06-m365-bec",
+    "name":  "S06 M365 BEC: inbox rule, OAuth consent, outbound mail",
+    "kind":  "cloud",
+    "case_prefix":  "CLOUD-S06-m365-bec",
+    "scope":  "synthetic cloud log exports",
+    "data":  "*.jsonl"
+}

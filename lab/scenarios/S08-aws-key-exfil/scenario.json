@@ -1,0 +1,8 @@
+﻿{
+    "id":  "S08-aws-key-exfil",
+    "name":  "S08 AWS: stolen deploy key, cross-account role, S3 exfiltration",
+    "kind":  "cloud",
+    "case_prefix":  "CLOUD-S08-aws-key-exfil",
+    "scope":  "synthetic cloud log exports",
+    "data":  "*.jsonl"
+}

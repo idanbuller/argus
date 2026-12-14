@@ -1,0 +1,6 @@
+YOUR FILES ARE ENCRYPTED
+
+Your network has been breached. Documents, spreadsheets and databases on this server have been
+encrypted with a unique key. To recover them, contact us within 72 hours.
+
+Do not rename the encrypted files. Do not use third-party recovery tools.

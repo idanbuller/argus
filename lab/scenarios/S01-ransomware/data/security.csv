@@ -1,0 +1,10 @@
+TimeCreated,Computer,SubjectUserName,EventID,Image,ParentImage,CommandLine
+2026-12-12T01:40:11Z,WIN10-01,CORP\alice,4688,C:\Program Files\Microsoft Office\OUTLOOK.EXE,explorer.exe,outlook.exe
+2026-12-12T01:41:02Z,WIN10-01,CORP\alice,4688,C:\Windows\System32\cmd.exe,OUTLOOK.EXE,cmd.exe /c powershell -nop -enc SQBFAFgA
+2026-12-12T01:41:05Z,WIN10-01,CORP\alice,4688,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,cmd.exe,powershell.exe -nop -w hidden -enc SQBFAFgA
+2026-12-12T01:43:20Z,WIN10-01,CORP\alice,4624,C:\Windows\System32\lsass.exe,,logon type 3 from 10.20.30.41
+2026-12-12T01:44:00Z,WIN10-02,CORP\alice,7045,C:\Windows\PSEXESVC.exe,,Service PSEXESVC installed
+2026-12-12T01:44:05Z,WIN10-02,CORP\alice,4688,C:\Windows\PSEXESVC.exe,services.exe,PSEXESVC.exe
+2026-12-12T01:45:30Z,FILE-01,CORP\alice,7045,C:\Windows\PSEXESVC.exe,,Service PSEXESVC installed
+2026-12-12T01:46:00Z,FILE-01,CORP\alice,4688,C:\Users\Public\enc.exe,PSEXESVC.exe,enc.exe --key 7f3a
+2026-12-12T02:10:00Z,WIN10-01,CORP\alice,1102,C:\Windows\System32\wevtutil.exe,,wevtutil.exe cl Security

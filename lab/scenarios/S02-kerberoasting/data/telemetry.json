@@ -1,0 +1,11 @@
+{
+  "present": [
+    "Security event log export (4769/4662/4624/4672)"
+  ],
+  "missing": [
+    "EDR",
+    "Sysmon",
+    "LSASS access auditing"
+  ],
+  "notes": "Domain controller security log only. No EDR, no Sysmon, and no object-access auditing on lsass, so credential dumping method and tooling cannot be established - only that replication rights were exercised."
+}

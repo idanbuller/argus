@@ -1,0 +1,8 @@
+﻿{
+    "id":  "S11-multicloud",
+    "name":  "S11 multi-cloud: Entra federation to AWS role to GCP service account",
+    "kind":  "cloud",
+    "case_prefix":  "CLOUD-S11-multicloud",
+    "scope":  "synthetic cloud log exports",
+    "data":  "*.jsonl"
+}

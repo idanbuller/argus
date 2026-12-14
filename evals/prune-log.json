@@ -1,0 +1,23 @@
+{
+  "deleted": [
+    "CFReDS-COMMS",
+    "CFReDS-HACKING",
+    "CFReDS-RECYCLE-c4e271",
+    "CFReDS-SHUTDOWN",
+    "CLOUD-S06-m365-bec-517196",
+    "CLOUD-S07-azure-runcommand-006fbe",
+    "CLOUD-S08-aws-key-exfil-5f563f",
+    "CLOUD-S09-k8s-escape-aff7a9",
+    "CLOUD-S10-gcp-sa-3cfbcb",
+    "CLOUD-S11-multicloud-9b059b",
+    "HOST-S01-ransomware-e346e1",
+    "HOST-S02-kerberoasting-95c02c",
+    "HOST-S03-fileless-wmi-238803",
+    "HOST-S05-wiper-vss-a694e8",
+    "HUNT-S14-1e5588",
+    "INC-S00-ACCEPTANCE"
+  ],
+  "count": 16,
+  "freed_bytes": 23441294,
+  "remaining": 34
+}

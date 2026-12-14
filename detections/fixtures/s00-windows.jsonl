@@ -1,0 +1,4 @@
+{"TimeCreated": "2026-12-12T02:14:41Z", "Computer": "WIN10-01", "User": "CORP\\alice", "EventID": 4688, "CommandLine": "powershell.exe -nop -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQA"}
+{"TimeCreated": "2026-12-12T02:15:12Z", "Computer": "WIN10-01", "User": "CORP\\alice", "EventID": 4688, "CommandLine": "C:\\Users\\alice\\AppData\\Local\\Temp\\svc.exe"}
+{"TimeCreated": "2026-12-12T02:16:55Z", "Computer": "WIN10-01", "User": "CORP\\alice", "EventID": 1102, "CommandLine": "wevtutil.exe cl Security"}
+{"TimeCreated": "2026-12-12T02:18:20Z", "Computer": "DC-01", "User": "svc_deploy", "EventID": 4688, "CommandLine": "powershell.exe -enc SQBFAFgA"}

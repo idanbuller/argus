@@ -1,0 +1,11 @@
+{
+  "present": [
+    "Security event log export (4688/1102)"
+  ],
+  "missing": [
+    "VSS metadata",
+    "backup server logs",
+    "Sysmon"
+  ],
+  "notes": "Security log only, and it was cleared at 05:23. Recovery points are gone by design, so the pre-deletion file content and the volume's prior state are unrecoverable - that is the scenario's point."
+}

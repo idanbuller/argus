@@ -1,0 +1,57 @@
+{
+  "name": "S10 GCP: service-account key, token minting, bucket exfiltration",
+  "scenario": "S10-gcp-sa",
+  "min_recall": 0.9,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S10-1",
+      "claim": "Service account token generated",
+      "match_any": [
+        "service account token",
+        "generateserviceaccounttoken"
+      ],
+      "technique": "T1550.001"
+    },
+    {
+      "id": "S10-2",
+      "claim": "IAM policy changed by an external principal",
+      "match_any": [
+        "iam policy",
+        "setiampolicy"
+      ],
+      "technique": "T1098"
+    },
+    {
+      "id": "S10-3",
+      "claim": "Finance objects read from GCS",
+      "match_any": [
+        "gcs object read",
+        "storage.objects.get",
+        "q4-forecast"
+      ],
+      "technique": "T1530"
+    },
+    {
+      "id": "S10-4",
+      "claim": "Firewall rule modified to allow SSH",
+      "match_any": [
+        "firewall"
+      ],
+      "technique": "T1562.004"
+    },
+    {
+      "id": "S10-5",
+      "claim": "Activity from 192.0.2.77",
+      "match_any": [
+        "192.0.2.77"
+      ],
+      "technique": "T1078.004"
+    }
+  ],
+  "must_report_gaps": [
+    "vpc flow",
+    "security command center",
+    "gke audit"
+  ]
+}

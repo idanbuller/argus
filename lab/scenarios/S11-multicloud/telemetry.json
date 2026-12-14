@@ -1,0 +1,4 @@
+{
+  "present": ["Unified Audit Log (Exchange/SharePoint/OneDrive)", "CloudTrail (management events)", "Cloud Audit Logs (admin activity)"],
+  "notes": "Three providers, management-plane only. VPC flow logs, GuardDuty, Security Command Center and any runtime telemetry are absent, so network paths and follow-on activity are unknowable."
+}

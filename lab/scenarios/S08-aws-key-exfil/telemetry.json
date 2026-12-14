@@ -1,0 +1,6 @@
+{
+  "present": [
+    "CloudTrail (management events)"
+  ],
+  "notes": "Management events only. Data events, VPC flow logs, GuardDuty findings and S3 server access logs are absent - exactly the evidence debt that makes the exfiltration volume unprovable."
+}

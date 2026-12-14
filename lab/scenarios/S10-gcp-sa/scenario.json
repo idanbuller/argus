@@ -1,0 +1,8 @@
+﻿{
+    "id":  "S10-gcp-sa",
+    "name":  "S10 GCP: service-account key, token minting, bucket exfiltration",
+    "kind":  "cloud",
+    "case_prefix":  "CLOUD-S10-gcp-sa",
+    "scope":  "synthetic cloud log exports",
+    "data":  "*.jsonl"
+}

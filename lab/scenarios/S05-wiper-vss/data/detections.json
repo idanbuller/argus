@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Shadow copies deleted (recovery inhibition)",
+    "contains": "vssadmin",
+    "technique": "T1490",
+    "severity": "critical",
+    "mode": "each",
+    "limit": 2
+  },
+  {
+    "title": "Backup catalog deleted",
+    "contains": "wbadmin",
+    "technique": "T1490",
+    "severity": "critical",
+    "mode": "each",
+    "limit": 2
+  },
+  {
+    "title": "Recovery environment disabled",
+    "contains": "recoveryenabled",
+    "technique": "T1562.001",
+    "severity": "high",
+    "mode": "each",
+    "limit": 2
+  },
+  {
+    "title": "Secure deletion tooling used on finance data",
+    "contains": "sdelete",
+    "technique": "T1485",
+    "severity": "critical",
+    "mode": "each",
+    "limit": 2
+  },
+  {
+    "title": "Security log cleared",
+    "contains": "1102",
+    "technique": "T1070.001",
+    "severity": "critical",
+    "mode": "each",
+    "limit": 2
+  }
+]

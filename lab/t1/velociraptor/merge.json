@@ -1,0 +1,7 @@
+{
+  "GUI": {"bind_address": "0.0.0.0", "bind_port": 8889},
+  "Frontend": {"bind_address": "0.0.0.0", "bind_port": 8000},
+  "API": {"bind_address": "0.0.0.0", "bind_port": 8001},
+  "Datastore": {"location": "/var/lib/velociraptor/data"},
+  "Logging": {"output": "stderr", "level": "info"}
+}

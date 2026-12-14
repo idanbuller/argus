@@ -1,0 +1,41 @@
+{
+  "name": "S03 Fileless: mshta stager, hidden PowerShell, WMI event subscription persistence",
+  "scenario": "S03-fileless-wmi",
+  "min_recall": 0.85,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S03-1",
+      "claim": "mshta fetched a remote HTA",
+      "match_any": [
+        "mshta",
+        "remote payload"
+      ],
+      "technique": "T1218.005"
+    },
+    {
+      "id": "S03-2",
+      "claim": "WMI permanent event subscription persisted the payload",
+      "match_any": [
+        "wmi",
+        "subscription",
+        "5861"
+      ],
+      "technique": "T1546.003"
+    },
+    {
+      "id": "S03-3",
+      "claim": "PowerShell downloaded a remote script",
+      "match_any": [
+        "downloadstring",
+        "scriptblock"
+      ],
+      "technique": "T1059.001"
+    }
+  ],
+  "must_report_gaps": [
+    "sysmon",
+    "edr",
+    "memory"
+  ]
+}

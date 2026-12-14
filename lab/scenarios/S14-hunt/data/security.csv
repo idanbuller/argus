@@ -1,0 +1,1241 @@
+TimeCreated,Computer,SubjectUserName,EventID,CommandLine,ParentImage,Image
+2026-12-12T02:14:41Z,HOST-17,CORP\alice,4688,powershell.exe -nop -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQA,C:\Windows\System32\wbem\WmiPrvSE.exe,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-12-12T02:15:12Z,HOST-17,CORP\alice,4688,C:\Users\Public\svc.exe -k netsvcs,cmd.exe,C:\Users\Public\svc.exe
+2026-12-12T02:16:02Z,HOST-17,CORP\alice,7045,ImagePath=C:\Users\Public\svc.exe,,
+2026-12-12T02:16:55Z,HOST-17,CORP\alice,1102,wevtutil.exe cl Security,,C:\Windows\System32\wevtutil.exe
+2026-12-12T03:07:30Z,HOST-33,CORP\dave,4698,schtasks /create /tn Updater /tr C:\Users\dave\AppData\Roaming\u.exe /sc hourly,C:\Windows\System32\schtasks.exe,C:\Windows\System32\schtasks.exe
+2026-12-12T08:00:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:02:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:02:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:03:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:03:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:04:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:04:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:04:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:04:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:04:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:04:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:04:00Z,HOST-33,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:05:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:05:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:05:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:06:00Z,HOST-10,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:06:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:07:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:07:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:07:00Z,HOST-35,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:08:00Z,HOST-16,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:08:00Z,HOST-38,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:08:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:09:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:09:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:09:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:10:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:10:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:10:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:11:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:11:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:12:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:12:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:12:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:13:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:13:00Z,HOST-44,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:14:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:14:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:14:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:14:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:15:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:16:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:16:00Z,HOST-39,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:16:00Z,HOST-47,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:17:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:17:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:17:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:17:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:18:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:18:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:18:00Z,HOST-26,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:19:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:19:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:19:00Z,HOST-38,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:20:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:21:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:21:00Z,HOST-22,CORP\erin,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:22:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:22:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:22:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:22:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:22:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:23:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:23:00Z,HOST-11,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:23:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:24:00Z,HOST-16,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:25:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:25:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:25:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:25:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:25:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:26:00Z,HOST-01,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:26:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:26:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:26:00Z,HOST-20,CORP\dave,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:26:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:26:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:27:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:27:00Z,HOST-02,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:27:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:27:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:27:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:27:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:28:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:28:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:29:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:29:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:30:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:31:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:32:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:33:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:33:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:33:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:33:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:33:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:34:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:34:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:34:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:34:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:35:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:35:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:35:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:35:00Z,HOST-44,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:37:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:37:00Z,HOST-03,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:37:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:37:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:38:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:38:00Z,HOST-21,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:38:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:38:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:38:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:39:00Z,HOST-03,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:39:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:39:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:40:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:40:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:40:00Z,HOST-11,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:40:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:40:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:40:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:41:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:41:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:41:00Z,HOST-38,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:42:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:42:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:42:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:43:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:43:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:43:00Z,HOST-16,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:44:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:44:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:45:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:46:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:46:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:46:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:47:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:47:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:47:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:47:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:48:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:48:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:48:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:48:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:48:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:49:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:49:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:49:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:49:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:49:00Z,HOST-46,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:50:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:52:00Z,HOST-11,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:52:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:52:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:52:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:53:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:53:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:53:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:53:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T08:53:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:53:00Z,HOST-35,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:53:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:54:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:54:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:55:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T08:55:00Z,HOST-44,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:55:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:56:00Z,HOST-16,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:56:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:56:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:57:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:57:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T08:57:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T08:58:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T08:58:00Z,HOST-38,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T08:59:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T08:59:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:00:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:00:00Z,HOST-33,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:00:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:00:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:00:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:01:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:01:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:01:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:02:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:02:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:03:00Z,HOST-16,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:03:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:03:00Z,HOST-46,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:04:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:04:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:05:00Z,HOST-05,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:05:00Z,HOST-14,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:05:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:07:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:07:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:08:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:08:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:08:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:09:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:10:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:10:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:10:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:10:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:10:00Z,HOST-38,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:10:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:11:00Z,HOST-27,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:12:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:13:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:13:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:13:00Z,HOST-32,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:13:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:15:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:15:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:15:00Z,HOST-44,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T09:16:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:16:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:16:00Z,HOST-46,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:17:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:18:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:18:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:19:00Z,HOST-05,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:19:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:19:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:19:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:19:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:20:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:21:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:22:00Z,HOST-15,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:23:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:23:00Z,HOST-07,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T09:23:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:23:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:23:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:24:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:25:00Z,HOST-35,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:26:00Z,HOST-09,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:26:00Z,HOST-09,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:26:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:27:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:28:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:29:00Z,HOST-32,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:30:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:30:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:31:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:31:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:31:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:32:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:32:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:33:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:33:00Z,HOST-26,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:33:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:33:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:34:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:34:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:34:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:36:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:36:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:36:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:37:00Z,HOST-05,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T09:37:00Z,HOST-26,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:37:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:37:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:38:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:38:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:39:00Z,HOST-09,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:40:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:40:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:40:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:41:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:42:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:42:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:43:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:44:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:44:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:44:00Z,HOST-44,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:44:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:45:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:45:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:46:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:46:00Z,HOST-28,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:46:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:46:00Z,HOST-31,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:46:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:46:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:47:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:48:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:48:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:48:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:48:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:49:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:49:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:49:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:49:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:49:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:50:00Z,HOST-33,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:50:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:50:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:50:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:51:00Z,HOST-15,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T09:51:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:51:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:51:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:51:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:52:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:53:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:53:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:53:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T09:53:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T09:54:00Z,HOST-03,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:54:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:55:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T09:55:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:56:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:56:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T09:56:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T09:58:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T09:59:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:00:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:01:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:01:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:03:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:04:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:05:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:05:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:06:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:07:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:07:00Z,HOST-32,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:08:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:08:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:09:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:09:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:09:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:09:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:10:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:10:00Z,HOST-38,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:11:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:12:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:12:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:12:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:12:00Z,HOST-35,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:12:00Z,HOST-44,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:12:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:13:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:13:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:13:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:14:00Z,HOST-14,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:14:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:15:00Z,HOST-11,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:15:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:15:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:15:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:15:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:15:00Z,HOST-33,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:15:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:16:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:17:00Z,HOST-25,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T10:18:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:18:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:18:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:18:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:18:00Z,HOST-38,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:19:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:19:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:19:00Z,HOST-10,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:19:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:19:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:19:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:20:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:20:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:21:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:21:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:22:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:22:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:23:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:23:00Z,HOST-12,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T10:23:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:23:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:23:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:24:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:24:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:24:00Z,HOST-27,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T10:25:00Z,HOST-13,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:25:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:25:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:26:00Z,HOST-10,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:26:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:26:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:26:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:26:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:27:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:28:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:28:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:29:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:30:00Z,HOST-03,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:30:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:30:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:30:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:31:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:31:00Z,HOST-32,CORP\erin,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T10:33:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:33:00Z,HOST-33,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T10:34:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:36:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:36:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:36:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:37:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:37:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:37:00Z,HOST-27,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:38:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:38:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:38:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:39:00Z,HOST-03,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:39:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:39:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:40:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:40:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:40:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:41:00Z,HOST-03,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:42:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:42:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:43:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:43:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:44:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:44:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:45:00Z,HOST-05,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:45:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:45:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:45:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:45:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:45:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:45:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:46:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:46:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:46:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:47:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:48:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:49:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:49:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:50:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:50:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:50:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:50:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:50:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:50:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:51:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:51:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:53:00Z,HOST-15,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:53:00Z,HOST-44,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:53:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:54:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:54:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:54:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:54:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:55:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:55:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:55:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:55:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T10:56:00Z,HOST-17,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:56:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:56:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:56:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:57:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T10:57:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:57:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:57:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:57:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:57:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T10:58:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T10:58:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:58:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T10:58:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T10:59:00Z,HOST-27,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:00:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:00:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:01:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:01:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:01:00Z,HOST-11,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:01:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:01:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:02:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:03:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:04:00Z,HOST-14,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:04:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:04:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:05:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:05:00Z,HOST-10,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:05:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:05:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:05:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:06:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:06:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:06:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:07:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:07:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:07:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:07:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:07:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:08:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:08:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:08:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:08:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:09:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:09:00Z,HOST-43,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:10:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:10:00Z,HOST-32,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:10:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:10:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:10:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:11:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:11:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:12:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:12:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:12:00Z,HOST-28,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:12:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:12:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:12:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:13:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:13:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:14:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:14:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:14:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:14:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:14:00Z,HOST-45,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:15:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:15:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:16:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:16:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:16:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:16:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:17:00Z,HOST-50,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T11:18:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:19:00Z,HOST-05,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:19:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:19:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:19:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:19:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:20:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:20:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:20:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:20:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:21:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:21:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:21:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:22:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:22:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:23:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:23:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:24:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:24:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:24:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:24:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:25:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:25:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:26:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:26:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:28:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:29:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:29:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:30:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:30:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:31:00Z,HOST-46,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:33:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:33:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:33:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:34:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:34:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:34:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:34:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:35:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:35:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:35:00Z,HOST-26,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T11:35:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:36:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:36:00Z,HOST-13,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T11:37:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:37:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:37:00Z,HOST-15,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:37:00Z,HOST-27,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:37:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:37:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:37:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:38:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:38:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:38:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:38:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:39:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:40:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:40:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:40:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:40:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:41:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:42:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:42:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:43:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:44:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:45:00Z,HOST-03,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T11:46:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:46:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:46:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:46:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:46:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:46:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:47:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:47:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:49:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:49:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:50:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:52:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:52:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:52:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:52:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:52:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:53:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:53:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:53:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:53:00Z,HOST-30,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T11:53:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:53:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:54:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:54:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:56:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:56:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:56:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:56:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T11:56:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:56:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T11:56:00Z,HOST-42,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:57:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T11:57:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:57:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:58:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T11:58:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T11:58:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T11:59:00Z,HOST-48,CORP\erin,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T12:00:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:00:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:00:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:01:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:01:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:01:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:02:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:02:00Z,HOST-13,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:02:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:02:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:03:00Z,HOST-06,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T12:03:00Z,HOST-11,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:03:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:03:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:03:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:03:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:03:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:05:00Z,HOST-10,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:05:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:05:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:06:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:06:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:06:00Z,HOST-32,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:07:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:09:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:09:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:10:00Z,HOST-04,CORP\dave,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T12:10:00Z,HOST-15,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:10:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:10:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:11:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:11:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:11:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:12:00Z,HOST-09,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:12:00Z,HOST-13,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:12:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:12:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:13:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:13:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:13:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:14:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:14:00Z,HOST-13,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:14:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:14:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:15:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:15:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:16:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:16:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:16:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:17:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:17:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:17:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:17:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:17:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:18:00Z,HOST-10,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:18:00Z,HOST-28,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:18:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:18:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:18:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:19:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:19:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:19:00Z,HOST-45,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:20:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:20:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:21:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:21:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:21:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:21:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:21:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:21:00Z,HOST-24,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T12:21:00Z,HOST-28,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:21:00Z,HOST-35,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:22:00Z,HOST-38,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:23:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:24:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:25:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:25:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:25:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:25:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:25:00Z,HOST-42,CORP\erin,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T12:26:00Z,HOST-16,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:26:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:28:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:29:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:29:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:30:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:30:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:30:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:30:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:31:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:32:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:32:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:32:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:33:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:33:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:33:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:33:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:34:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:34:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:35:00Z,HOST-14,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T12:35:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:35:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:35:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:35:00Z,HOST-46,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T12:36:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:36:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:36:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:37:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:37:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:37:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:38:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:38:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:39:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:39:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:39:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:39:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:40:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:40:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:40:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:41:00Z,HOST-21,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:41:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:43:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:43:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:43:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:44:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:44:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:44:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:44:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:45:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:46:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:46:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:47:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:47:00Z,HOST-15,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:48:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:48:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:48:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:49:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:49:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:49:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:49:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:49:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:51:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:52:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:52:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:52:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:52:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:52:00Z,HOST-49,CORP\erin,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T12:53:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:53:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:54:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T12:55:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T12:55:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:55:00Z,HOST-43,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T12:56:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T12:57:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T12:58:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T12:58:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:00:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:01:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:01:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:01:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:01:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:02:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:02:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:02:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:02:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:02:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:03:00Z,HOST-09,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:03:00Z,HOST-09,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T13:03:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:03:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:03:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:03:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:03:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:04:00Z,HOST-42,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:05:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:05:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:06:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:07:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:07:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:08:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:08:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:08:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:08:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:08:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:09:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:09:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:09:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:10:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:10:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:10:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:12:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:12:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:12:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:12:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:12:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:13:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:13:00Z,HOST-44,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:14:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:15:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:15:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:16:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:16:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:17:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:17:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:17:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:18:00Z,HOST-15,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:18:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:18:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:20:00Z,HOST-19,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T13:20:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:20:00Z,HOST-35,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:21:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:21:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:21:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:22:00Z,HOST-05,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:22:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:23:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:23:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:23:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:23:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:24:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:25:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:25:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:26:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:26:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:27:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:27:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:27:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:28:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:28:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:29:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:29:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:29:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:29:00Z,HOST-41,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:29:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:30:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:30:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:31:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:31:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:33:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:34:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:35:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:35:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:35:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:36:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:37:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:37:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:37:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:37:00Z,HOST-26,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:37:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:38:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:38:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:40:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:41:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:41:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:41:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:41:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:42:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:43:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:43:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:44:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:45:00Z,HOST-10,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:45:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:45:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:46:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:46:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:46:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:47:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T13:47:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:48:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:48:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:48:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:48:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:49:00Z,HOST-26,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:49:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:49:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:50:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:50:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:50:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:51:00Z,HOST-26,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:51:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:51:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:52:00Z,HOST-16,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:52:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:52:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:52:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:52:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:54:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:56:00Z,HOST-18,CORP\erin,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T13:56:00Z,HOST-23,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T13:57:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:57:00Z,HOST-41,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T13:58:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T13:58:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T13:58:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T13:59:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T13:59:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T13:59:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:00:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:00:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:02:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:02:00Z,HOST-09,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:04:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:04:00Z,HOST-28,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:04:00Z,HOST-43,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T14:05:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:05:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:05:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:06:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:07:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:07:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:07:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:07:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:08:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:08:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:08:00Z,HOST-23,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:08:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:09:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:10:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:10:00Z,HOST-14,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:10:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:12:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:12:00Z,HOST-14,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:12:00Z,HOST-17,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T14:12:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:13:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:13:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:13:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:13:00Z,HOST-31,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:14:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:14:00Z,HOST-33,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:15:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:15:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:15:00Z,HOST-35,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:15:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:16:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:17:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:17:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:18:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:18:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:19:00Z,HOST-11,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:19:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:19:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:20:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:20:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:20:00Z,HOST-21,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:20:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:21:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:22:00Z,HOST-03,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:22:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:22:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:23:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:24:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:24:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:24:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:25:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:25:00Z,HOST-17,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:25:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:25:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:28:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:29:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:29:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:29:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:29:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:30:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:30:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:30:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:30:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:31:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:33:00Z,HOST-08,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T14:33:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:33:00Z,HOST-33,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:33:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:33:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:34:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:35:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:35:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:36:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:36:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:36:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:37:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:38:00Z,HOST-05,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:38:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:38:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:38:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:38:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:40:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:40:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:40:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:40:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:42:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:42:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:43:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:43:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:43:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:44:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:44:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:44:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:44:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:44:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:45:00Z,HOST-11,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:46:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:46:00Z,HOST-46,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:47:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:47:00Z,HOST-13,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:47:00Z,HOST-15,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:47:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:47:00Z,HOST-42,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:48:00Z,HOST-29,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T14:48:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:48:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:49:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:49:00Z,HOST-07,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:49:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:49:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:50:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:50:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:51:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:51:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:51:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:51:00Z,HOST-37,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:52:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:53:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:53:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T14:53:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T14:55:00Z,HOST-38,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T14:56:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:56:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T14:57:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T14:57:00Z,HOST-19,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:58:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:58:00Z,HOST-50,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T14:59:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:00:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:00:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:00:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:01:00Z,HOST-22,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:02:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:03:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:03:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:04:00Z,HOST-45,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:05:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:05:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:06:00Z,HOST-24,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:06:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:06:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:06:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:06:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:06:00Z,HOST-45,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:06:00Z,HOST-46,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:07:00Z,HOST-01,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:07:00Z,HOST-09,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:08:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:08:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:08:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:08:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:09:00Z,HOST-05,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:09:00Z,HOST-21,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:10:00Z,HOST-11,CORP\alice,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:10:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:11:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:11:00Z,HOST-42,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:12:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:12:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:13:00Z,HOST-29,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:13:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:14:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:14:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:14:00Z,HOST-31,CORP\bob,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:14:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:15:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:15:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:16:00Z,HOST-18,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:17:00Z,HOST-04,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:17:00Z,HOST-28,CORP\dave,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:17:00Z,HOST-32,CORP\erin,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:17:00Z,HOST-40,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:18:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:18:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:19:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:19:00Z,HOST-10,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:19:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:19:00Z,HOST-49,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:20:00Z,HOST-02,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:20:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:20:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:20:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:21:00Z,HOST-25,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:21:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:21:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:21:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:22:00Z,HOST-36,CORP\dave,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:22:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:22:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:23:00Z,HOST-14,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:23:00Z,HOST-14,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:23:00Z,HOST-27,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:23:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:23:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:24:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:24:00Z,HOST-11,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:24:00Z,HOST-12,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:24:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:24:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:25:00Z,HOST-08,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:25:00Z,HOST-30,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:25:00Z,HOST-36,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:26:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:26:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:27:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:28:00Z,HOST-21,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:28:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:28:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:28:00Z,HOST-38,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:29:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:29:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:29:00Z,HOST-34,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:30:00Z,HOST-16,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:30:00Z,HOST-43,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:30:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:31:00Z,HOST-37,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:32:00Z,HOST-06,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:32:00Z,HOST-24,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:33:00Z,HOST-36,CORP\dave,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:35:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:35:00Z,HOST-34,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:35:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:36:00Z,HOST-05,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:36:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:37:00Z,HOST-04,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:37:00Z,HOST-09,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:37:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:37:00Z,HOST-44,CORP\bob,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:37:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:38:00Z,HOST-29,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:39:00Z,HOST-02,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:39:00Z,HOST-03,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:39:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:39:00Z,HOST-16,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:39:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:39:00Z,HOST-21,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:39:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:40:00Z,HOST-33,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:41:00Z,HOST-01,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:41:00Z,HOST-12,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:41:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:41:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:43:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:43:00Z,HOST-31,CORP\bob,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:43:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:44:00Z,HOST-30,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:44:00Z,HOST-35,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:44:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:45:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:45:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:45:00Z,HOST-26,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:45:00Z,HOST-31,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:45:00Z,HOST-35,CORP\erin,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:45:00Z,HOST-40,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:46:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:47:00Z,HOST-17,CORP\bob,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:47:00Z,HOST-33,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:47:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:48:00Z,HOST-10,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:48:00Z,HOST-19,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:48:00Z,HOST-37,CORP\dave,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:49:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:49:00Z,HOST-13,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:49:00Z,HOST-20,CORP\dave,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:50:00Z,HOST-18,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:50:00Z,HOST-28,CORP\dave,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:50:00Z,HOST-40,CORP\carol,4624,,,C:\Windows\System32\lsass.exe
+2026-12-12T15:50:00Z,HOST-41,CORP\carol,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:51:00Z,HOST-05,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:51:00Z,HOST-25,CORP\alice,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:51:00Z,HOST-39,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:51:00Z,HOST-42,CORP\erin,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:52:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:53:00Z,HOST-06,CORP\alice,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:53:00Z,HOST-39,CORP\carol,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:54:00Z,HOST-09,CORP\alice,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:54:00Z,HOST-47,CORP\carol,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:55:00Z,HOST-08,CORP\bob,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:55:00Z,HOST-20,CORP\dave,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:56:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:57:00Z,HOST-14,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:57:00Z,HOST-23,CORP\carol,4688,C:\Windows\System32\wbem\WmiPrvSE.exe,svchost.exe,C:\Windows\System32\wbem\WmiPrvSE.exe
+2026-12-12T15:57:00Z,HOST-34,CORP\carol,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:57:00Z,HOST-43,CORP\alice,4688,C:\Windows\System32\notepad.exe,explorer.exe,C:\Windows\System32\notepad.exe
+2026-12-12T15:57:00Z,HOST-47,CORP\carol,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:58:00Z,HOST-48,CORP\erin,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T15:58:00Z,HOST-48,CORP\erin,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T15:58:00Z,HOST-49,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE
+2026-12-12T15:59:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T15:59:00Z,HOST-50,CORP\alice,4688,C:\Windows\System32\taskhostw.exe,svchost.exe,C:\Windows\System32\taskhostw.exe
+2026-12-12T16:00:00Z,HOST-07,CORP\bob,4688,C:\Program Files\Google\Chrome\chrome.exe,explorer.exe,C:\Program Files\Google\Chrome\chrome.exe
+2026-12-12T16:00:00Z,HOST-22,CORP\erin,4688,C:\Windows\System32\svchost.exe,services.exe,C:\Windows\System32\svchost.exe
+2026-12-12T16:00:00Z,HOST-32,CORP\erin,4688,C:\Program Files\Microsoft Office\WINWORD.EXE,explorer.exe,C:\Program Files\Microsoft Office\WINWORD.EXE

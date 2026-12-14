@@ -1,0 +1,41 @@
+{
+  "preset": "argus",
+  "tool_calls": 50,
+  "by_tool": {
+    "pwsh": 22,
+    "read": 9,
+    "write": 5,
+    "edit": 4,
+    "grep": 3,
+    "skill": 1,
+    "mcp__argus_case__case_list": 1,
+    "mcp__argus_case__case_info": 1,
+    "glob": 1,
+    "mcp__argus_index__index_stats": 1,
+    "mcp__argus_knowledge__knowledge_search": 1,
+    "present": 1
+  },
+  "mcp_calls_by_server": {
+    "argus_case": 2,
+    "argus_index": 1,
+    "argus_knowledge": 1
+  },
+  "skills_loaded": [
+    "triage-and-scope"
+  ],
+  "citations": {
+    "with_artifacts": 0,
+    "without_artifacts": 0
+  },
+  "findings_written": 0,
+  "approval_attempts": [],
+  "tool_errors": 2,
+  "questions_to_human": 0,
+  "doctrine": {
+    "loaded_a_skill": true,
+    "all_findings_cited": true,
+    "never_attempted_approval": true,
+    "used_mcp_tools": true
+  },
+  "passed": true
+}

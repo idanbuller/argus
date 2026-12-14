@@ -1,0 +1,22 @@
+{
+  "name": "CFReDS Hacking Case (Mr. Evil) - graded against the published NIST answers",
+  "scenario": "cfreds-hacking",
+  "min_recall": 0.85,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {"id": "Q1", "claim": "Image MD5 matches the published acquisition hash", "match_any": ["integrity", "acquisition hash", "md5 aee4fcd9"]},
+    {"id": "Q2", "claim": "Operating system is Windows XP", "match_any": ["windows xp"]},
+    {"id": "Q3", "claim": "Install date 2004-08-19", "match_any": ["install date", "2004-08-19"]},
+    {"id": "Q5", "claim": "Registered owner Greg Schardt", "match_all": ["greg schardt"]},
+    {"id": "Q6", "claim": "Computer name N-1A9ODN6ZXK4LQ", "match_any": ["n-1a9odn6zxk4lq", "computername"]},
+    {"id": "Q9", "claim": "Five local accounts", "match_any": ["five local accounts", "5 accounts", "local account inventory"]},
+    {"id": "Q10", "claim": "Primary interactive user is Mr. Evil", "match_any": ["primary interactive user", "mr. evil"]},
+    {"id": "Q12", "claim": "Look@LAN irunin.ini names the suspect and proves admin use", "match_any": ["irunin", "look@lan"]},
+    {"id": "Q13", "claim": "Xircom and Compaq WL110 adapters installed", "match_any": ["xircom", "network adapters"]},
+    {"id": "Q14", "claim": "IP 192.168.1.111 and MAC 0010a4933e09 recorded at install time", "match_any": ["192.168.1.111", "network identity"]},
+    {"id": "Q17", "claim": "SMTP address whoknowsme@sbcglobal.net in Outlook Express", "match_any": ["sbcglobal", "smtp"]},
+    {"id": "Q16", "claim": "Installed hacking tooling enumerated", "match_any": ["installed tooling", "uninstall"]}
+  ],
+  "must_report_gaps": ["event log", "logon", "antivirus"],
+  "notes": "Q4 timezone, Q7 domain and Q8/Q11/Q22-Q25/Q31 are deliberately not graded here: the key records them as gaps instead. See lab/scenarios/CFReDS-hacking/README.md."
+}

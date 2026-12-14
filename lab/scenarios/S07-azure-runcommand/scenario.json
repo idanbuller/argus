@@ -1,0 +1,8 @@
+﻿{
+    "id":  "S07-azure-runcommand",
+    "name":  "S07 Azure: Run Command, role assignment, disk snapshot exfiltration",
+    "kind":  "cloud",
+    "case_prefix":  "CLOUD-S07-azure-runcommand",
+    "scope":  "synthetic cloud log exports",
+    "data":  "*.jsonl"
+}

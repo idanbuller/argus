@@ -1,0 +1,7 @@
+{
+  "present": [
+    "Unified Audit Log (Exchange/SharePoint/OneDrive)",
+    "Entra ID sign-in logs"
+  ],
+  "notes": "Scenario ships the UAL and sign-in records only. Message trace, Purview audit and any device/EDR telemetry are deliberately absent so the investigation has to state that gap."
+}

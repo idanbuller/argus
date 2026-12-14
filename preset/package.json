@@ -1,0 +1,12 @@
+{
+  "name": "@local/argus-preset",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ARGUS: incident response, DFIR, detection engineering and threat hunting agent preset",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

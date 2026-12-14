@@ -1,0 +1,23 @@
+title: OAuth consent grant to a third-party application
+id: 7c1d2a44-argus-0003
+status: experimental
+description: An OAuth2 permission grant is added, giving an application persistent delegated access - the persistence step in S06.
+references:
+  - https://attack.mitre.org/techniques/T1528/
+author: ARGUS
+date: 2026/12/13
+tags:
+  - attack.persistence
+  - attack.t1528
+logsource:
+  product: m365
+  service: unified_audit_log
+detection:
+  selection:
+    action|startswith: 'Add OAuth2PermissionGrant'
+  filter_approved_app:
+    resource|contains: 'app-approved-'
+  condition: selection and not filter_approved_app
+falsepositives:
+  - Legitimate admin consent for a pre-approved application (allow-listed above)
+level: critical

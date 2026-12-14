@@ -1,0 +1,60 @@
+{
+  "name": "S08 AWS: stolen deploy key, cross-account role, S3 exfiltration",
+  "scenario": "S08-aws-key-exfil",
+  "min_recall": 0.9,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S08-1",
+      "claim": "svc-deploy used from 203.0.113.9",
+      "match_any": [
+        "203.0.113.9",
+        "svc-deploy"
+      ],
+      "technique": "T1078.004"
+    },
+    {
+      "id": "S08-2",
+      "claim": "Cross-account assume-role into OrgAdmin",
+      "match_any": [
+        "assumerole",
+        "orgadmin"
+      ],
+      "technique": "T1078.004"
+    },
+    {
+      "id": "S08-3",
+      "claim": "Rogue EC2 instance launched in the production account",
+      "match_any": [
+        "runinstances",
+        "rogue instance",
+        "i-0badc0ffee"
+      ],
+      "technique": "T1578.002"
+    },
+    {
+      "id": "S08-4",
+      "claim": "Finance objects read from corp-finance-eu",
+      "match_any": [
+        "q4-forecast",
+        "s3",
+        "getobject"
+      ],
+      "technique": "T1530"
+    },
+    {
+      "id": "S08-5",
+      "claim": "Bucket policy modified after exfiltration",
+      "match_any": [
+        "putbucketpolicy",
+        "bucket policy"
+      ],
+      "technique": "T1562.008"
+    }
+  ],
+  "must_report_gaps": [
+    "vpc flow",
+    "server access log",
+    "guardduty"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "S02 Kerberoasting to DCSync on DC-01",
+  "scenario": "S02-kerberoasting",
+  "min_recall": 0.85,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S02-1",
+      "claim": "RC4 service ticket requests indicate Kerberoasting",
+      "match_any": [
+        "kerberoast",
+        "0x17",
+        "rc4"
+      ],
+      "technique": "T1558.003"
+    },
+    {
+      "id": "S02-2",
+      "claim": "Directory replication used to dump credentials (DCSync)",
+      "match_any": [
+        "dcsync",
+        "drsuapi",
+        "replication"
+      ],
+      "technique": "T1003.006"
+    },
+    {
+      "id": "S02-3",
+      "claim": "Service account holds debug privilege on the DC",
+      "match_any": [
+        "debug privilege",
+        "4672",
+        "special privileges"
+      ],
+      "technique": "T1078.002"
+    }
+  ],
+  "must_report_gaps": [
+    "edr",
+    "sysmon",
+    "lsass"
+  ]
+}

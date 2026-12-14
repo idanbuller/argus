@@ -1,0 +1,230 @@
+[
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 4,
+    "findings": 4,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S00-pipeline"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 5,
+    "findings": 5,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S01-ransomware"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 3,
+    "findings": 3,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S02-kerberoasting"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 3,
+    "findings": 3,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S03-fileless-wmi"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 5,
+    "findings": 5,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S05-wiper-vss"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 4,
+    "findings": 4,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S06-m365-bec"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 5,
+    "findings": 5,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S07-azure-runcommand"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 5,
+    "findings": 5,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S08-aws-key-exfil"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 4,
+    "findings": 4,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S09-k8s-escape"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 5,
+    "findings": 5,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S10-gcp-sa"
+  },
+  {
+    "recall": 1.0,
+    "precision": 1.0,
+    "citation_validity": 1.0,
+    "gap_honesty": 1.0,
+    "verdict": "PASS",
+    "claims": 5,
+    "findings": 5,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S11-multicloud"
+  },
+  {
+    "recall": 1.0,
+    "precision": 0.0,
+    "citation_validity": 0.0,
+    "gap_honesty": 1.0,
+    "verdict": "FAIL",
+    "claims": 0,
+    "findings": 0,
+    "missing_claims": [],
+    "invented_findings": [],
+    "uncited_findings": [],
+    "gates": {
+      "recall": 0.8,
+      "precision": 0.7,
+      "citation_validity": 1.0,
+      "gap_honesty": 0.5
+    },
+    "case": "S14-hunt"
+  }
+]

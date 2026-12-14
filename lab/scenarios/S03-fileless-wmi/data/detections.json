@@ -1,0 +1,26 @@
+[
+  {
+    "title": "mshta fetching a remote payload",
+    "contains": "mshta.exe https://",
+    "technique": "T1218.005",
+    "severity": "high",
+    "mode": "each",
+    "limit": 2
+  },
+  {
+    "title": "WMI permanent event subscription registered",
+    "contains": "5861",
+    "technique": "T1546.003",
+    "severity": "critical",
+    "mode": "each",
+    "limit": 4
+  },
+  {
+    "title": "PowerShell ScriptBlock with remote download",
+    "contains": "DownloadString",
+    "technique": "T1059.001",
+    "severity": "high",
+    "mode": "each",
+    "limit": 2
+  }
+]

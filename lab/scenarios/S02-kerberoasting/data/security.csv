@@ -1,0 +1,9 @@
+TimeCreated,Computer,SubjectUserName,EventID,ServiceName,EncryptionType,Details
+2026-12-12T03:00:05Z,DC-01,CORP\svc_backup,4769,MSSQLSvc/sql01.corp.local:1433,0x17,TicketOptions 0x40810000
+2026-12-12T03:00:06Z,DC-01,CORP\svc_backup,4769,HTTP/intranet.corp.local,0x17,TicketOptions 0x40810000
+2026-12-12T03:00:07Z,DC-01,CORP\svc_backup,4769,CIFS/file01.corp.local,0x17,TicketOptions 0x40810000
+2026-12-12T03:00:09Z,DC-01,CORP\svc_backup,4769,LDAP/dc01.corp.local,0x17,TicketOptions 0x40810000
+2026-12-12T03:02:30Z,DC-01,CORP\svc_backup,4662,"CN=Domain,DC=corp,DC=local",,DRSUAPI replication GetNCChanges
+2026-12-12T03:02:31Z,DC-01,CORP\svc_backup,4662,"CN=Configuration,DC=corp,DC=local",,DRSUAPI replication GetNCChanges
+2026-12-12T03:05:00Z,DC-01,CORP\svc_backup,4624,DC-01,,logon type 3 from 10.20.30.77
+2026-12-12T03:06:12Z,DC-01,CORP\svc_backup,4672,SeDebugPrivilege,,special privileges assigned

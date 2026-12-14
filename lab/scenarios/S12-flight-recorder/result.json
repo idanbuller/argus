@@ -1,0 +1,176 @@
+{
+  "posture_A": {
+    "label": "post-detection capture (17 min after pod death)",
+    "recoverable": 6,
+    "authenticated": 0,
+    "total": 12,
+    "coverage_pct": 50.0,
+    "authenticated_pct": 0.0,
+    "missing": [
+      "pod spec + image digest",
+      "container stdout (app log)",
+      "process tree / cmdline",
+      "filesystem delta in container layer",
+      "environment variables / mounted secrets metadata",
+      "S3 object access (exfil)"
+    ],
+    "rows": [
+      {
+        "artifact": "pod spec + image digest",
+        "source": "kube-apiserver audit",
+        "available": false,
+        "authenticated": false
+      },
+      {
+        "artifact": "container stdout (app log)",
+        "source": "node log rotation",
+        "available": false,
+        "authenticated": false
+      },
+      {
+        "artifact": "process tree / cmdline",
+        "source": "runtime sensor (eBPF)",
+        "available": false,
+        "authenticated": false
+      },
+      {
+        "artifact": "filesystem delta in container layer",
+        "source": "node overlay2",
+        "available": false,
+        "authenticated": false
+      },
+      {
+        "artifact": "environment variables / mounted secrets metadata",
+        "source": "kubelet / CRI",
+        "available": false,
+        "authenticated": false
+      },
+      {
+        "artifact": "image pull manifest (registry)",
+        "source": "registry audit",
+        "available": true,
+        "authenticated": false
+      },
+      {
+        "artifact": "k8s audit record of the exec",
+        "source": "kube-apiserver audit",
+        "available": true,
+        "authenticated": false
+      },
+      {
+        "artifact": "node journal (kubelet/containerd)",
+        "source": "journald",
+        "available": true,
+        "authenticated": false
+      },
+      {
+        "artifact": "VPC flow records",
+        "source": "flow logs (enabled at T0)",
+        "available": true,
+        "authenticated": false
+      },
+      {
+        "artifact": "DNS query log",
+        "source": "resolver log",
+        "available": true,
+        "authenticated": false
+      },
+      {
+        "artifact": "cloud API calls from the pod identity",
+        "source": "CloudTrail",
+        "available": true,
+        "authenticated": false
+      },
+      {
+        "artifact": "S3 object access (exfil)",
+        "source": "data events",
+        "available": false,
+        "authenticated": false
+      }
+    ]
+  },
+  "posture_B": {
+    "label": "armed continuous capture (identity-pinned, sha256 + RFC3161)",
+    "recoverable": 12,
+    "authenticated": 12,
+    "total": 12,
+    "coverage_pct": 100.0,
+    "authenticated_pct": 100.0,
+    "missing": [],
+    "rows": [
+      {
+        "artifact": "pod spec + image digest",
+        "source": "kube-apiserver audit",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "container stdout (app log)",
+        "source": "node log rotation",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "process tree / cmdline",
+        "source": "runtime sensor (eBPF)",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "filesystem delta in container layer",
+        "source": "node overlay2",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "environment variables / mounted secrets metadata",
+        "source": "kubelet / CRI",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "image pull manifest (registry)",
+        "source": "registry audit",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "k8s audit record of the exec",
+        "source": "kube-apiserver audit",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "node journal (kubelet/containerd)",
+        "source": "journald",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "VPC flow records",
+        "source": "flow logs (enabled at T0)",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "DNS query log",
+        "source": "resolver log",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "cloud API calls from the pod identity",
+        "source": "CloudTrail",
+        "available": true,
+        "authenticated": true
+      },
+      {
+        "artifact": "S3 object access (exfil)",
+        "source": "data events",
+        "available": true,
+        "authenticated": true
+      }
+    ]
+  },
+  "evidence_debt_pp": 50.0
+}

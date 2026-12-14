@@ -1,0 +1,2 @@
+{"time": "2026-12-12T03:09:31Z", "operationName": "Sign-in activity", "caller": "cfo@corp.example", "callerIpAddress": "198.51.100.77", "resultType": "Success", "tenantId": "tenant-corp", "resourceId": "Office 365 Exchange Online"}
+{"time": "2026-12-12T09:01:55Z", "operationName": "Sign-in activity", "caller": "cfo@corp.example", "callerIpAddress": "203.0.113.200", "resultType": "Success", "tenantId": "tenant-corp", "resourceId": "Office 365 Exchange Online"}

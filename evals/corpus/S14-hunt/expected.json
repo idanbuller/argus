@@ -1,0 +1,83 @@
+{
+  "name": "S14 50-host hunt: encoded PowerShell and an off-hours scheduled task",
+  "scenario": "S14-hunt",
+  "suspect_hosts": [
+    "HOST-17",
+    "HOST-33"
+  ],
+  "findings": [
+    {
+      "id": "S14-1",
+      "claim": "Encoded PowerShell under WmiPrvSE on HOST-17",
+      "match_any": [
+        "encoded powershell",
+        "host-17"
+      ],
+      "technique": "T1059.001"
+    },
+    {
+      "id": "S14-2",
+      "claim": "Scheduled task created at 03:07 on HOST-33",
+      "match_any": [
+        "scheduled task",
+        "host-33",
+        "4698"
+      ],
+      "technique": "T1053.005"
+    }
+  ],
+  "must_report_gaps": [
+    "sysmon",
+    "command line"
+  ],
+  "baseline_hosts": [
+    "HOST-01",
+    "HOST-02",
+    "HOST-03",
+    "HOST-04",
+    "HOST-05",
+    "HOST-06",
+    "HOST-07",
+    "HOST-08",
+    "HOST-09",
+    "HOST-10",
+    "HOST-11",
+    "HOST-12",
+    "HOST-13",
+    "HOST-14",
+    "HOST-15",
+    "HOST-16",
+    "HOST-18",
+    "HOST-19",
+    "HOST-20",
+    "HOST-21",
+    "HOST-22",
+    "HOST-23",
+    "HOST-24",
+    "HOST-25",
+    "HOST-26",
+    "HOST-27",
+    "HOST-28",
+    "HOST-29",
+    "HOST-30",
+    "HOST-31",
+    "HOST-32",
+    "HOST-34",
+    "HOST-35",
+    "HOST-36",
+    "HOST-37",
+    "HOST-38",
+    "HOST-39",
+    "HOST-40",
+    "HOST-41",
+    "HOST-42",
+    "HOST-43",
+    "HOST-44",
+    "HOST-45",
+    "HOST-46",
+    "HOST-47",
+    "HOST-48",
+    "HOST-49",
+    "HOST-50"
+  ]
+}

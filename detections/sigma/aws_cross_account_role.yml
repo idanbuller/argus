@@ -1,0 +1,22 @@
+title: Cross-account role assumption into an admin role
+id: 7c1d2a44-argus-0002
+status: experimental
+description: A principal assumes a role whose name indicates administrative scope, the pivot seen in S08 and S11.
+references:
+  - https://attack.mitre.org/techniques/T1078/004/
+author: ARGUS
+date: 2026/12/13
+tags:
+  - attack.defense_evasion
+  - attack.t1078.004
+logsource:
+  product: aws
+  service: cloudtrail
+detection:
+  selection:
+    action|startswith: 'AssumeRole'
+    resource|contains: 'OrgAdmin'
+  condition: selection
+falsepositives:
+  - Break-glass administrative role assumptions, which should be ticketed
+level: critical

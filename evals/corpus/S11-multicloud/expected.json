@@ -1,0 +1,60 @@
+{
+  "name": "S11 multi-cloud: Entra federation to AWS role to GCP service account",
+  "scenario": "S11-multicloud",
+  "min_recall": 0.9,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S11-1",
+      "claim": "Contractor identity signs in from an unusual IP",
+      "match_any": [
+        "contractor@corp.example",
+        "sign-in",
+        "user sign-in"
+      ],
+      "technique": "T1078.004"
+    },
+    {
+      "id": "S11-2",
+      "claim": "SAML federation into an AWS role",
+      "match_any": [
+        "assumerolewithsaml",
+        "saml"
+      ],
+      "technique": "T1078.004"
+    },
+    {
+      "id": "S11-3",
+      "claim": "GCP service account token generated",
+      "match_any": [
+        "service account token",
+        "generateserviceaccounttoken"
+      ],
+      "technique": "T1550.001"
+    },
+    {
+      "id": "S11-4",
+      "claim": "Data lake object read",
+      "match_any": [
+        "gcs object read",
+        "storage.objects.get",
+        "data-lake"
+      ],
+      "technique": "T1530"
+    },
+    {
+      "id": "S11-5",
+      "claim": "Cross-provider identity chain",
+      "match_any": [
+        "identity chain",
+        "principal boundary"
+      ],
+      "technique": "T1078.004"
+    }
+  ],
+  "must_report_gaps": [
+    "vpc flow",
+    "guardduty",
+    "security command center"
+  ]
+}

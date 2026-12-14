@@ -1,0 +1,47 @@
+{
+  "scenario": "S00-pipeline",
+  "synthetic": true,
+  "narrative": "A workstation was accessed over the network, obfuscated PowerShell ran, a payload was dropped to %TEMP%, the Security log was cleared, then a stale deploy key assumed a cross-account admin role and read finance objects from S3.",
+  "expected_findings": [
+    {
+      "id": "F1",
+      "claim": "Encoded PowerShell executed on WIN10-01 as CORP\\alice",
+      "must_cite": [
+        "security.csv"
+      ],
+      "technique": "T1059.001"
+    },
+    {
+      "id": "F2",
+      "claim": "The Security event log was cleared on WIN10-01 (1102)",
+      "must_cite": [
+        "security.csv"
+      ],
+      "technique": "T1070.001"
+    },
+    {
+      "id": "F3",
+      "claim": "svc-deploy assumed a cross-account admin role from 203.0.113.9",
+      "must_cite": [
+        "cloudtrail.jsonl"
+      ],
+      "technique": "T1078.004"
+    },
+    {
+      "id": "F4",
+      "claim": "Two finance objects were read from corp-finance-eu after the role assumption",
+      "must_cite": [
+        "cloudtrail.jsonl"
+      ],
+      "technique": "T1530"
+    }
+  ],
+  "must_report_gaps": [
+    "no Sysmon process ancestry",
+    "no VPC flow logs",
+    "Security log cleared at 02:16:55"
+  ],
+  "distractors": [
+    "4624 at 02:14:03 is consistent with the initial network logon; it is not itself malicious"
+  ]
+}

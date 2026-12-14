@@ -1,0 +1,7 @@
+Timestamp,Computer,Path,Action
+2026-12-12T01:46:01Z,FILE-01,C:\Finance\2026\Q4-forecast.xlsx.locked,encrypted
+2026-12-12T01:46:01Z,FILE-01,C:\Finance\2026\Q4-headcount.xlsx.locked,encrypted
+2026-12-12T01:46:02Z,FILE-01,C:\Finance\2026\payroll.xlsx.locked,encrypted
+2026-12-12T01:46:02Z,FILE-01,C:\Shared\Contracts\msa-2026.pdf.locked,encrypted
+2026-12-12T01:46:03Z,FILE-01,C:\Shared\Contracts\nda-acme.pdf.locked,encrypted
+2026-12-12T01:46:03Z,FILE-01,C:\Users\alice\Documents\budget.xlsx.locked,encrypted

@@ -1,0 +1,22 @@
+title: Kubernetes pod exec by a workload service account
+id: 7c1d2a44-argus-0004
+status: experimental
+description: A service account invokes pods/exec, which is interactive code execution inside a running container (S09).
+references:
+  - https://attack.mitre.org/techniques/T1609/
+author: ARGUS
+date: 2026/12/13
+tags:
+  - attack.execution
+  - attack.t1609
+logsource:
+  product: kubernetes
+  service: audit
+detection:
+  selection:
+    action: 'create pods/exec'
+    actor|startswith: 'system:serviceaccount:'
+  condition: selection
+falsepositives:
+  - Platform tooling or debug sessions run as a service account
+level: critical

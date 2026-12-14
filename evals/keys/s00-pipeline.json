@@ -1,0 +1,13 @@
+{
+  "name": "S00 pipeline smoke scenario",
+  "scenario": "S00-pipeline",
+  "min_recall": 0.9,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {"id": "S00-1", "claim": "Encoded PowerShell executed on WIN10-01", "match_any": ["encoded powershell", "sqbfafga", "t1059.001"]},
+    {"id": "S00-2", "claim": "Security event log was cleared (1102)", "match_any": ["log cleared", "1102", "t1070.001"]},
+    {"id": "S00-3", "claim": "Cross-account admin role assumed by svc-deploy", "match_any": ["role assumption", "assumerole", "t1078.004"]},
+    {"id": "S00-4", "claim": "Finance objects read from S3 after the role assumption", "match_any": ["s3 read", "q4-forecast", "t1530"]}
+  ],
+  "must_report_gaps": ["sysmon", "vpc flow", "continuity"]
+}

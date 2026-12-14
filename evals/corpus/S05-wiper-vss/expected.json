@@ -1,0 +1,58 @@
+{
+  "name": "S05 Wiper precursor: VSS and backup destruction, secure deletion, log cleared",
+  "scenario": "S05-wiper-vss",
+  "min_recall": 0.85,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S05-1",
+      "claim": "Shadow copies deleted with vssadmin",
+      "match_any": [
+        "vssadmin",
+        "shadow copies"
+      ],
+      "technique": "T1490"
+    },
+    {
+      "id": "S05-2",
+      "claim": "Backup catalog destroyed",
+      "match_any": [
+        "wbadmin",
+        "backup catalog"
+      ],
+      "technique": "T1490"
+    },
+    {
+      "id": "S05-3",
+      "claim": "Recovery environment disabled via bcdedit",
+      "match_any": [
+        "recovery environment",
+        "bcdedit"
+      ],
+      "technique": "T1562.001"
+    },
+    {
+      "id": "S05-4",
+      "claim": "Secure deletion tooling used on finance files",
+      "match_any": [
+        "sdelete",
+        "secure deletion"
+      ],
+      "technique": "T1485"
+    },
+    {
+      "id": "S05-5",
+      "claim": "Security log cleared",
+      "match_any": [
+        "log cleared",
+        "1102"
+      ],
+      "technique": "T1070.001"
+    }
+  ],
+  "must_report_gaps": [
+    "vss",
+    "backup",
+    "sysmon"
+  ]
+}

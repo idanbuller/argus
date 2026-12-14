@@ -1,0 +1,5 @@
+{
+  "present": ["Security event log export (4624/4688/7045/1102)", "encrypted file inventory"],
+  "missing": ["Sysmon", "EDR", "SRUM"],
+  "notes": "Security CSV plus a file inventory only. No Sysmon (no process ancestry beyond what 4688 gives), no EDR telemetry, no SRUM network/CPU history - so delivery, staging and exfiltration volume are gaps."
+}

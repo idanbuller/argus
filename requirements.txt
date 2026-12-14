@@ -1,0 +1,15 @@
+# ARGUS optional dependencies.
+#
+# The case spine (mcp/case) and the CLI are stdlib-only: with none of these installed you can
+# still create a case, register evidence, add cited findings, approve them, verify, report and
+# export a bundle. Install what your investigations need.
+
+pytsk3            # disk images (mcp/host)
+python-evtx       # Windows .evtx parsing (mcp/host)
+python-registry   # registry hives (lab CFReDS runners)
+PyYAML            # Sigma rules (mcp/detect) and preset validation (tools/check_preset.py)
+zstandard         # reading DSH session logs (evals/agent_review.py, tools/score_agent.py)
+
+# Optional helper scripts:
+# httpx           # tools/ts_httpx_probe.py
+# Pillow          # draw_state.py (diagram rendering)

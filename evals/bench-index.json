@@ -1,0 +1,22 @@
+{
+  "rows": 1000000,
+  "ingest_seconds": 21.55,
+  "rows_per_second": 46394,
+  "db_mb": 418.1,
+  "search_substring": {
+    "ms": 190,
+    "rows": 50
+  },
+  "search_host": {
+    "ms": 24,
+    "rows": 50
+  },
+  "aggregate_host": {
+    "ms": 101,
+    "rows": 25
+  },
+  "timeline_window": {
+    "ms": 3,
+    "rows": 200
+  }
+}

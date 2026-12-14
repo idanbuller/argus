@@ -1,0 +1,13 @@
+{
+  "id": "S02-kerberoasting",
+  "name": "S02 Kerberoasting to DCSync on DC-01",
+  "kind": "host",
+  "case_prefix": "HOST-S02-kerberoasting",
+  "scope": "synthetic domain controller security log",
+  "data": "*.csv",
+  "detections": [
+    {"title": "Kerberoasting: RC4 service ticket requests", "contains": "0x17", "technique": "T1558.003", "severity": "high", "mode": "count", "limit": 50},
+    {"title": "DCSync: directory replication used by a non-DC principal", "contains": "DRSUAPI", "technique": "T1003.006", "severity": "critical", "mode": "each", "limit": 3},
+    {"title": "Special privileges assigned to a service account", "contains": "SeDebugPrivilege", "technique": "T1078.002", "severity": "high", "mode": "each", "limit": 2}
+  ]
+}

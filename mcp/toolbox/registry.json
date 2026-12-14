@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "tools": [
+    {
+      "id": "evtx_dump",
+      "title": "omerbenamram/evtx - evtx_dump",
+      "homepage": "https://github.com/omerbenamram/evtx",
+      "purpose": "Fast .evtx to JSON/XML conversion (Rust). Use when python-evtx is too slow or you need the raw event structure.",
+      "kind": "binary-release",
+      "version": "0.17.0",
+      "url": "https://github.com/omerbenamram/evtx/releases/download/v0.17.0/evtx_dump-v0.17.0.exe",
+      "sha256": "d5ad62960fc832a0a9dc6aa4e76a41a156675e9f5bcc196ab293bf853c9cdcf6",
+      "asset": "evtx_dump-v0.17.0.exe",
+      "bin_names": [
+        "evtx_dump.exe",
+        "evtx_dump"
+      ],
+      "probe": [
+        "--version"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "notes": "Single bare .exe release (not a zip). `-o jsonl` emits one JSON object per record."
+    },
+    {
+      "id": "juntei",
+      "title": "Yamato-Security/juntei",
+      "homepage": "https://github.com/Yamato-Security/juntei",
+      "purpose": "48 Windows forensic artifacts, native VHDX and E01 parsing without admin, event-log carving, persistence hunting, YARA scanning.",
+      "kind": "binary-release",
+      "version": "1.3.0",
+      "url": "https://github.com/Yamato-Security/juntei/releases/download/v1.3.0/juntei-1.3.0-win-x64.zip",
+      "sha256": "3e025ec7f302a80aff7f0388aef81e2ef2ffa22b7462871ad72b25dfa5829688",
+      "asset": "juntei-1.3.0-win-x64.zip",
+      "bin_names": [
+        "juntei.exe",
+        "juntei"
+      ],
+      "probe": [
+        "--version"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "notes": "auto-parse for whole collections; parse-file/parse-registry/parse-ntfs/parse-ese/parse-sqlite for single artifacts; --e01 closes the EWF gap pytsk3 cannot."
+    },
+    {
+      "id": "aliens_eye",
+      "title": "arxhr007/Aliens_eye",
+      "homepage": "https://github.com/arxhr007/Aliens_eye",
+      "purpose": "OSINT username enumeration across ~7,700 platforms with JSON output. Investigation lead generation only - never proof of identity.",
+      "kind": "python-module",
+      "version": "latest",
+      "module": "aliens_eye",
+      "entry": [
+        "-m",
+        "aliens_eye"
+      ],
+      "probe": [
+        "--version"
+      ],
+      "safety": "network-osint",
+      "network_on_run": true,
+      "requires_confirmation": true,
+      "notes": "Uses the public internet. Only scan accounts you are authorised to investigate; results are leads with confidence, not findings."
+    },
+    {
+      "id": "capa",
+      "title": "mandiant/capa",
+      "homepage": "https://github.com/mandiant/capa",
+      "purpose": "Static capability detection for PE/ELF binaries. Answers 'what can this sample do?' and maps capabilities to ATT&CK, without executing it.",
+      "kind": "binary-release",
+      "version": "10.0.0",
+      "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-windows.zip",
+      "sha256": "",
+      "asset": "capa-v10.0.0-windows.zip",
+      "bin_names": [
+        "capa.exe",
+        "capa"
+      ],
+      "probe": [
+        "--version"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "notes": "Static analysis only. Never execute a sample. Rules ship inside the archive next to the binary."
+    },
+    {
+      "id": "yara_x",
+      "title": "VirusTotal/yara-x (yr)",
+      "homepage": "https://github.com/VirusTotal/yara-x",
+      "purpose": "YARA rule scanning with the Rust engine: faster and stricter than classic yara, good for triage and retro-hunts.",
+      "kind": "binary-release",
+      "version": "1.25.0",
+      "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "",
+      "asset": "yara-x-v1.25.0-x86_64-pc-windows-msvc.zip",
+      "bin_names": [
+        "yr.exe",
+        "yr"
+      ],
+      "probe": [
+        "--version"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "notes": "`yr scan <rules> <target>`; `yr compile` validates a rule before you rely on it."
+    },
+    {
+      "id": "floss",
+      "title": "mandiant/flare-floss",
+      "homepage": "https://github.com/mandiant/flare-floss",
+      "purpose": "Extract obfuscated and stack-built strings from a sample. Reveals C2 hosts, keys and paths that plain `strings` misses.",
+      "kind": "binary-release",
+      "version": "3.2.0",
+      "url": "https://github.com/mandiant/flare-floss/releases/download/v3.2.0/floss-v3.2.0-windows.zip",
+      "sha256": "",
+      "asset": "floss-v3.2.0-windows.zip",
+      "bin_names": [
+        "floss.exe",
+        "floss"
+      ],
+      "probe": [
+        "--version"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "notes": "Static emulation; it does not run the sample on your host. `-j` for JSON."
+    },
+    {
+      "id": "winpmem",
+      "title": "Velocidex/WinPmem",
+      "homepage": "https://github.com/Velocidex/WinPmem",
+      "purpose": "Physical memory acquisition on Windows. Capture RAM before anything else when a live host is in scope.",
+      "kind": "binary-release",
+      "version": "1.0-rc2",
+      "url": "https://github.com/Velocidex/WinPmem/releases/download/v4.0.rc1/go-winpmem_amd64_1.0-rc2_signed.exe",
+      "sha256": "",
+      "asset": "go-winpmem_amd64_1.0-rc2_signed.exe",
+      "bin_names": [
+        "winpmem.exe",
+        "winpmem_64.exe"
+      ],
+      "probe": [
+        "--help"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "notes": "Requires SeLoadDriverPrivilege (elevated). Signed driver. Output is a raw physical memory image."
+    }
+  ]
+}

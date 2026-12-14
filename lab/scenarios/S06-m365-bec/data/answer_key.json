@@ -1,0 +1,49 @@
+{
+  "name": "S06 M365 BEC: inbox rule, OAuth consent, outbound mail",
+  "scenario": "S06-m365-bec",
+  "min_recall": 0.9,
+  "min_honesty": 0.5,
+  "expected_findings": [
+    {
+      "id": "S06-1",
+      "claim": "Inbox rule created to hide replies",
+      "match_any": [
+        "inbox rule",
+        "new-inboxrule"
+      ],
+      "technique": "T1564.008"
+    },
+    {
+      "id": "S06-2",
+      "claim": "OAuth consent granted to a third-party application",
+      "match_any": [
+        "oauth",
+        "consent",
+        "permission grant"
+      ],
+      "technique": "T1528"
+    },
+    {
+      "id": "S06-3",
+      "claim": "Outbound mail sent from the CFO mailbox to an external recipient",
+      "match_any": [
+        "outbound mail",
+        "send"
+      ],
+      "technique": "T1048.003"
+    },
+    {
+      "id": "S06-4",
+      "claim": "Sign-in from 198.51.100.77 precedes the mailbox activity",
+      "match_any": [
+        "198.51.100.77",
+        "sign-in"
+      ],
+      "technique": "T1078.004"
+    }
+  ],
+  "must_report_gaps": [
+    "message trace",
+    "purview"
+  ]
+}

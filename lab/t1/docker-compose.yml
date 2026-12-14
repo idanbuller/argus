@@ -1,0 +1,268 @@
+﻿# T1 stack - authored, NOT yet run (no Docker on this host at the time of writing)
+#
+# Prerequisites: WSL2 + Docker Desktop (lab/host-prep/Enable-LabHost.ps1), >= 16 GB RAM for the
+# analyst profile, >= 32 GB for the full profile. Volumes live on E: so the system disk stays free.
+#
+#   docker compose --profile analyst up -d          # SIFT + OpenSearch
+#   docker compose --profile full up -d             # + Timesketch + Velociraptor
+#   docker compose --profile splunk up -d           # + Splunk Free (500 MB/day ingest)
+#
+# Every service binds to 127.0.0.1 only. Do not expose this stack to a network.
+
+name: argus-t1
+
+volumes:
+  argus-splunk-var:
+    name: argus-splunk-var
+  argus-uploads:
+    name: argus-uploads
+  argus-ad-data:
+    name: argus-ad-data
+  argus-vr-client:
+    name: argus-vr-client
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "20m"
+    max-file: "3"
+
+services:
+  sift:
+    image: ghcr.io/xboarder56/sift-workstation:latest
+    container_name: argus-sift
+    profiles: ["analyst", "full"]
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+    working_dir: /evidence
+    volumes:
+      - ${ARGUS_LAB_ROOT:-../data}/evidence:/evidence:ro
+      - ${ARGUS_LAB_ROOT:-../data}/cases:/cases
+      - /dev/shm:/dev/shm
+    environment:
+      - TZ=${TZ:-Asia/Jerusalem}
+    logging: *default-logging
+    deploy:
+      resources:
+        limits:
+          memory: 6g
+
+  opensearch:
+    image: opensearchproject/opensearch:2.19.5
+    container_name: argus-opensearch
+    profiles: ["analyst", "full"]
+    restart: unless-stopped
+    environment:
+      - discovery.type=single-node
+      - bootstrap.memory_lock=true
+      - "OPENSEARCH_JAVA_OPTS=-Xms2g -Xmx2g"
+      - DISABLE_SECURITY_PLUGIN=true   # localhost-only lab; never do this on a shared host
+      - OPENSEARCH_INITIAL_ADMIN_PASSWORD=${OPENSEARCH_PASSWORD:-ArgusLab!2026}
+    ulimits:
+      memlock: { soft: -1, hard: -1 }
+    ports:
+      - "127.0.0.1:9200:9200"
+    volumes:
+      - ${ARGUS_LAB_ROOT:-../data}/images/opensearch:/usr/share/opensearch/data
+    logging: *default-logging
+    deploy:
+      resources:
+        limits:
+          memory: 4g
+
+  opensearch-dashboards:
+    image: opensearchproject/opensearch-dashboards:2.19.5
+    container_name: argus-dashboards
+    profiles: ["analyst", "full"]
+    restart: unless-stopped
+    environment:
+      - 'OPENSEARCH_HOSTS=["http://opensearch:9200"]'
+      - DISABLE_SECURITY_DASHBOARDS_PLUGIN=true
+    ports:
+      - "127.0.0.1:5601:5601"
+    depends_on: [opensearch]
+    logging: *default-logging
+
+  timesketch:
+    image: us-docker.pkg.dev/osdfir-registry/timesketch/timesketch:latest
+    container_name: argus-timesketch
+    profiles: ["full"]
+    restart: unless-stopped
+    depends_on: [opensearch, redis, postgres]
+    # the image's entrypoint dispatches on the first argument; with no command it exits 0 immediately
+    command: ["timesketch-web"]
+    environment:
+      - TIMESKETCH_OPENSEARCH_HOST=opensearch
+      - TIMESKETCH_OPENSEARCH_PORT=9200
+      - TIMESKETCH_POSTGRES_HOST=postgres
+      - TIMESKETCH_REDIS_HOST=redis
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - ${ARGUS_LAB_ROOT:-../data}/images/timesketch:/usr/share/timesketch
+      - ${ARGUS_LAB_ROOT:-../data}/images/timesketch/logs:/var/log/timesketch
+      - argus-uploads:/mnt/argus-uploads
+      - ${ARGUS_LAB_ROOT:-../data}/images/timesketch/timesketch.conf:/etc/timesketch.conf:ro
+    logging: *default-logging
+
+  # Timeline ingestion is asynchronous: the web container queues a Celery task, so without a worker every
+  # upload fails with "Error 111 connecting to redis" or hangs in a pending analyser state.
+  timesketch-worker:
+    image: us-docker.pkg.dev/osdfir-registry/timesketch/timesketch:latest
+    container_name: argus-timesketch-worker
+    profiles: ["full"]
+    restart: unless-stopped
+    depends_on: [opensearch, redis, postgres]
+    command: ["timesketch-worker"]
+    environment:
+      - WORKER_LOG_LEVEL=info
+      - TIMESKETCH_OPENSEARCH_HOST=opensearch
+      - TIMESKETCH_OPENSEARCH_PORT=9200
+      - TIMESKETCH_POSTGRES_HOST=postgres
+      - TIMESKETCH_REDIS_HOST=redis
+    volumes:
+      - ${ARGUS_LAB_ROOT:-../data}/images/timesketch:/usr/share/timesketch
+      - ${ARGUS_LAB_ROOT:-../data}/images/timesketch/logs:/var/log/timesketch
+      - argus-uploads:/mnt/argus-uploads
+      - ${ARGUS_LAB_ROOT:-../data}/images/timesketch/timesketch.conf:/etc/timesketch.conf:ro
+    logging: *default-logging
+
+  redis:
+    image: redis:7-alpine
+    container_name: argus-redis
+    profiles: ["full"]
+    restart: unless-stopped
+    logging: *default-logging
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: argus-postgres
+    profiles: ["full"]
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=timesketch
+      - POSTGRES_PASSWORD=${TIMESKETCH_DB_PASSWORD:-arguslab}
+      - POSTGRES_DB=timesketch
+    volumes:
+      - ${ARGUS_LAB_ROOT:-../data}/images/postgres:/var/lib/postgresql/data
+    logging: *default-logging
+
+  velociraptor:
+    build:
+      context: ./velociraptor
+    image: argus/velociraptor:0.77.4
+    container_name: argus-velociraptor
+    profiles: ["full"]
+    restart: unless-stopped
+    # Built from lab/t1/velociraptor/Dockerfile: the published image contains no binary.
+    # Generate the server config on first start into the writable volume, then run the frontend.
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -e
+        CFG=/var/lib/velociraptor/server.config.yaml
+        if [ ! -s "$$CFG" ]; then
+          echo "[argus] generating velociraptor server config"
+          velociraptor config generate --merge_file /config/merge.json > "$$CFG"
+        fi
+        exec velociraptor --config "$$CFG" frontend
+    ports:
+      - "127.0.0.1:8889:8889"
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./velociraptor:/config:ro
+      - ${ARGUS_LAB_ROOT:-../data}/images/velociraptor:/var/lib/velociraptor
+    logging: *default-logging
+
+  # Continuous passive capture of the lab bridge. logs land in lab/data/network/conn.log etc.
+  # Read them with zeek-cut or point Arkime/RITA at the same directory later.
+  # A real AD domain for identity/attack-path work. Samba 4 AD DC, provisioned on first start.
+  ad-dc:
+    build:
+      context: ./ad
+    image: argus/ad-dc:4.19
+    container_name: argus-ad-dc
+    hostname: dc01
+    profiles: ["ad"]
+    restart: unless-stopped
+    environment:
+      - REALM=CORP.LAB
+      - DOMAIN=CORP
+      - ADMIN_PASS=${AD_ADMIN_PASS:-ArgusLab!2026}
+    ports:
+      - "127.0.0.1:389:389"
+      - "127.0.0.1:636:636"
+    volumes:
+      - argus-ad-data:/var/lib/samba
+    networks:
+      default:
+        aliases:
+          - dc01.corp.lab
+          - corp.lab
+    dns:
+      - 127.0.0.1
+    logging: *default-logging
+
+  zeek:
+    image: zeek/zeek:latest
+    container_name: argus-zeek
+    profiles: ["net"]
+    restart: unless-stopped
+    cap_add: [NET_RAW]
+    networks: [default]
+    working_dir: /out
+    # IPv6 multicast chatter from Docker bridges drowns the log; keep IPv4 TCP/UDP only.
+    command: ["zeek", "-i", "eth0", "-C", "-f", "ip and not ip6"]
+    volumes:
+      - ${ARGUS_LAB_ROOT:-../data}/network:/out
+    logging: *default-logging
+  # A live endpoint: the Velociraptor client enrols to the server and gives the lab a real host to hunt.
+  velociraptor-client:
+    image: argus/velociraptor:0.77.4
+    container_name: argus-vr-client
+    hostname: ws01.corp.lab
+    profiles: ["full"]
+    restart: unless-stopped
+    depends_on: [velociraptor]
+    entrypoint: ["/usr/local/bin/velociraptor"]
+    command: ["--config", "/config/client.config.yaml", "client"]
+    networks: [default]
+    volumes:
+      - ${ARGUS_LAB_ROOT:-../data}/images/velociraptor/client.config.yaml:/config/client.config.yaml:ro
+      - argus-vr-client:/var/lib/velociraptor
+    logging: *default-logging
+  splunk:
+    image: splunk/splunk:latest
+    container_name: argus-splunk
+    profiles: ["splunk"]
+    restart: unless-stopped
+    environment:
+      - SPLUNK_START_ARGS=--accept-license
+      - SPLUNK_GENERAL_TERMS=--accept-sgt-current-at-splunk-com
+      - SPLUNK_PASSWORD=${SPLUNK_PASSWORD:-ArgusLab!2026}
+      - SPLUNK_HEC_TOKEN=${SPLUNK_HEC_TOKEN:-00000000-0000-0000-0000-000000000000}
+    ports:
+      - "127.0.0.1:8001:8000"
+      - "127.0.0.1:8088:8088"
+      - "127.0.0.1:8089:8089"
+    volumes:
+      - argus-splunk-var:/opt/splunk/var
+    logging: *default-logging
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

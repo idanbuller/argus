@@ -1,0 +1,26 @@
+title: Encoded PowerShell command line
+id: 3f2b9c1e-argus-0001
+status: experimental
+description: Detects PowerShell invoked with base64-encoding switches, the pattern seen in the S00 scenario.
+references:
+  - https://attack.mitre.org/techniques/T1059/001/
+author: ARGUS
+date: 2026/12/13
+tags:
+  - attack.execution
+  - attack.t1059.001
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    CommandLine|contains:
+      - '-enc'
+      - '-EncodedCommand'
+      - 'FromBase64String'
+  filter_maintenance:
+    User|startswith: 'svc_'
+  condition: selection and not filter_maintenance
+falsepositives:
+  - Legitimate administrative scripting with encoded commands
+level: high

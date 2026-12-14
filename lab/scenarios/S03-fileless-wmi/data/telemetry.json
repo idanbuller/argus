@@ -1,0 +1,11 @@
+{
+  "present": [
+    "Security event log export (4688/5861/4104)"
+  ],
+  "missing": [
+    "Sysmon",
+    "EDR",
+    "memory image"
+  ],
+  "notes": "Security log only. No Sysmon (so no process ancestry beyond 4688), no EDR, and no memory capture - so the script content beyond the 4104 fragment and any in-memory payload cannot be examined."
+}
