@@ -33,6 +33,47 @@ install / task registration, the first SRUM hour. A program created after the la
 its age cannot be measured from the clock. **Signers are not checked by the desktop parse** and the Signals
 note says so.
 
+## See the UI
+
+The images below are the **Crow-Eye project's own screenshots** (GPL-3.0, © Ghassan Elsman), linked from
+its repository — not screenshots from a run performed in this workshop. The 0.15.2 **Workday** and
+**Signals** views do not have a published screenshot yet; the descriptions above and the UI steps below are
+how to reach them.
+
+**Prefetch table** — one row per `.pf`, with run count and every kept run time. This is the kind of
+birth/run-time evidence the Signals "First seen" value reads.
+
+<img src="https://github.com/user-attachments/assets/f400d4b3-e8f6-4c57-a59e-7f24107bc9e7" width="820" alt="Crow-Eye Prefetch table">
+
+**Search Filter** — choose the artifact tables to search and an optional time window.
+
+<img src="https://github.com/user-attachments/assets/bcdb9f14-6f13-45f4-a3d8-92871f73ab83" width="820" alt="Crow-Eye Search Filter dialog">
+
+**Row Details** — a record opened from a table, with Copy to Clipboard and Export.
+
+<img src="https://github.com/user-attachments/assets/b3f113f5-4cd8-482d-86dd-b0b18ff650a0" width="820" alt="Crow-Eye Row Details dialog">
+
+**Timeline** — the case's events on one timeline (heat map, week and day views). Note the **AI Agents**
+lane in the source switches.
+
+<img src="https://raw.githubusercontent.com/Ghassan-elsman/Crow-Eye/main/docs/images/timeline-visualization.png" width="900" alt="Crow-Eye timeline">
+
+**User Activity dashboard** — the dashboard view that 0.15.2's User Behavior builds on; 0.15.2 opens User
+Behavior on the **Workday** and adds **Replay the day**.
+
+<img src="https://raw.githubusercontent.com/Ghassan-elsman/Crow-Eye/main/docs/images/user-activity-dashboard.png" width="900" alt="Crow-Eye User Activity dashboard">
+
+**AI Agents dashboard** — prompts, commands, file changes and programs an AI agent ran; this evidence feeds
+the Workday's AI-agent lane.
+
+<img src="https://raw.githubusercontent.com/Ghassan-elsman/Crow-Eye/main/docs/images/ai-agents-dashboard.png" width="900" alt="Crow-Eye AI Agents dashboard">
+
+More: [Crow-Eye README → Screenshots](https://github.com/Ghassan-elsman/Crow-Eye#-screenshots) ·
+[docs/images](https://github.com/Ghassan-elsman/Crow-Eye/tree/main/docs/images) ·
+[demo video](https://youtu.be/hbvNlBhTfdQ) ·
+[Correlation Engine walkthrough](https://youtu.be/NxuoFrZvVHE) ·
+[Start Here PDF (8 pages)](https://github.com/Ghassan-elsman/Crow-Eye/releases/download/0.15.2/Crow-Eye-Start-Here.pdf)
+
 ## ARGUS integration
 
 Crow-Eye is registered as a `desktop-app`, not a binary the toolbox launches:
