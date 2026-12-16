@@ -1,4 +1,4 @@
-﻿"""
+"""
 run_all - one command that verifies the whole ARGUS build.
 
 Runs: unit tests, skill validation, every lab scenario, and the detection gate.
@@ -29,7 +29,7 @@ SUITES = [
     ("unit: identity", [sys.executable, "-m", "unittest", "discover", "-s", str(ROOT / "mcp" / "identity"), "-p", "test_*.py"]),
     ("skills", [sys.executable, str(ROOT / "tools" / "check_skills.py")]),
     ("preset preflight", [sys.executable, str(ROOT / "tools" / "check_preset.py")]),
-    ("tool status", [sys.executable, "-c", "import sys; sys.path.insert(0, r'include'.replace('include','mcp/toolbox')); import toolbox_core as tb; rows=tb.status(); missing=[r['id'] for r in rows if not r['installed']]; print('installed %d/%d' % (len(rows)-len(missing), len(rows))); sys.exit(0 if not missing else 1)"]),
+    ("tool status", [sys.executable, "-c", "import sys; sys.path.insert(0, r'include'.replace('include','mcp/toolbox')); import toolbox_core as tb; rows=tb.status(); expect=[r for r in rows if r.get('runnable') and r.get('platform_supported', True)]; missing=[r['id'] for r in expect if not r['installed']]; print('installed %d/%d runnable tools (%d registered, %d manual/other-platform)' % (len(expect)-len(missing), len(expect), len(rows), len(rows)-len(expect))); sys.exit(0 if not missing else 1)"]),
     ("S12 flight recorder", [sys.executable, str(ROOT / "lab" / "scenarios" / "S12-flight-recorder" / "run_s12.py")]),
     ("S13 detections", [sys.executable, str(ROOT / "lab" / "scenarios" / "S13-detections" / "run_detections.py")]),
     ("S14 hunt", [sys.executable, str(ROOT / "lab" / "scenarios" / "S14-hunt" / "run_hunt.py")]),

@@ -1,8 +1,9 @@
-﻿"""Tests for the toolbox: registry gating, install path, argv safety, output caps, audit."""
+"""Tests for the toolbox: registry gating, install path, argv safety, output caps, audit."""
 
 import json
 import shutil
 import sys
+import tarfile
 import unittest
 import uuid
 import zipfile
@@ -44,6 +45,50 @@ class ToolboxTests(unittest.TestCase):
         self.assertFalse(rows["juntei"]["installed"])
         self.assertIn("48 Windows forensic artifacts", rows["juntei"]["purpose"])
 
+    def test_new_tools_are_registered_with_kind_and_platform(self):
+        reg = tb.load_registry()
+        self.assertEqual(reg["crow_eye"]["kind"], "desktop-app")
+        self.assertEqual(reg["crow_eye"]["platforms"], ["win32"])
+        self.assertEqual(reg["kangal"]["kind"], "binary-release")
+        self.assertEqual(reg["kangal"]["platforms"], ["darwin"])
+        self.assertEqual(reg["dfir_companion"]["kind"], "service")
+        self.assertEqual(reg["dfir_companion"]["sha256"], "3ea7e542286652ae2ed9179f9068738b2df87308246943ae48ff321b1ee11ece")
+
+    def test_status_reports_kind_and_platform(self):
+        rows = {r["id"]: r for r in tb.status()}
+        self.assertEqual(rows["crow_eye"]["kind"], "desktop-app")
+        self.assertFalse(rows["crow_eye"]["runnable"])
+        self.assertEqual(rows["kangal"]["platforms"], ["darwin"])
+        self.assertIn("platform_supported", rows["kangal"])
+
+    def test_foreign_platform_tool_is_refused(self):
+        spec = {"kangal": {"id": "kangal", "title": "Kangal", "purpose": "t", "kind": "binary-release",
+                           "safety": "read-only", "platforms": ["darwin"],
+                           "bin_names": ["kangal"], "probe": ["--help"]}}
+        with mock.patch.object(tb, "load_registry", lambda: spec), \
+                mock.patch.object(tb.sys, "platform", "win32"):
+            with self.assertRaises(tb.ToolError) as ctx:
+                tb.run("kangal", [])
+        self.assertIn("declared for", str(ctx.exception))
+
+    def test_desktop_app_is_not_launched(self):
+        reg = tb.load_registry()
+        with mock.patch.object(tb, "load_registry", lambda: {"crow_eye": reg["crow_eye"]}), \
+                mock.patch.object(tb.sys, "platform", "win32"):
+            with self.assertRaises(tb.ToolError) as ctx:
+                tb.run("crow_eye", [])
+        self.assertIn("desktop application", str(ctx.exception))
+
+    def test_service_is_not_run_as_a_one_shot(self):
+        reg = tb.load_registry()
+        fake = {"bin": str(Path(sys.executable))}
+        with mock.patch.object(tb, "load_registry", lambda: {"dfir_companion": reg["dfir_companion"]}), \
+                mock.patch.object(tb, "installed_map", lambda: {"dfir_companion": fake}), \
+                mock.patch.object(tb.sys, "platform", "win32"):
+            with self.assertRaises(tb.ToolError) as ctx:
+                tb.run("dfir_companion", [])
+        self.assertIn("service", str(ctx.exception))
+
     def test_unknown_tool_is_refused(self):
         with self.assertRaises(tb.ToolError):
             tb.run("definitely_not_a_tool", [])
@@ -76,6 +121,23 @@ class ToolboxTests(unittest.TestCase):
         self.assertTrue(Path(rec["bin"]).exists())
         self.assertEqual(rec["sha256"], "abc123")
         self.assertTrue(tb.INSTALLED.exists())
+
+    def test_install_extracts_tarball(self):
+        src = self.tmp / "payload"
+        src.mkdir(exist_ok=True)
+        exe = src / "kangal-darwin-universal"
+        exe.write_text("binary 1.0", encoding="utf-8")
+        tpath = self.tmp / "kangal.tar.gz"
+        with tarfile.open(tpath, "w:gz") as t:
+            t.add(exe, arcname="kangal-darwin-universal")
+        spec = {"stub": {"id": "stub", "title": "Stub", "purpose": "test", "kind": "binary-release",
+                         "safety": "read-only", "platforms": ["win32"],
+                         "bin_names": ["kangal-darwin-universal"], "probe": ["--help"]}}
+        with mock.patch.object(tb, "load_registry", lambda: spec), \
+                mock.patch.object(tb, "_download", lambda url, dest: (shutil.copy(tpath, dest), "abc123")[1]):
+            rec = tb.install("stub", url="https://example.invalid/tool.tar.gz", sha256="abc123")
+        self.assertTrue(Path(rec["bin"]).exists())
+        self.assertEqual(Path(rec["bin"]).name, "kangal-darwin-universal")
 
     def test_install_rejects_hash_mismatch(self):
         zpath = self._fake_zip()

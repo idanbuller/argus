@@ -4,6 +4,33 @@ Append-only. One entry per working session.
 
 ---
 
+## 2026-12-16 (round 45) - three new external tools onboarded: Crow-Eye, Kangal, DFIR-Companion
+
+| Addition | State | Evidence |
+|---|---|---|
+| `mcp/toolbox/registry.json` - `crow_eye` 0.15.2, `kangal` b96091, `dfir_companion` 0.50.0 | registered | 10 entries total |
+| registry `kind`: `desktop-app`, `service` + optional `platforms` | working | `tool_status` reports `kind`, `platform_supported`, `runnable` |
+| `toolbox_core` - platform gate, tar.gz extraction, service/desktop refusal on run/probe | working | toolbox tests |
+| **DFIR-Companion 0.50.0** win-x64 zip (sha256 `3ea7e542…`) | installed, hash-verified | `tool_probe` reports installed/service, not launched |
+| Crow-Eye 0.15.2 | registered, **manual install** (Windows GUI, vendor MSI) | not launched by ARGUS; ingest its exports |
+| Kangal b96091 | registered, **darwin only** | not runnable on this Windows host |
+| `docs/TOOLBOX.md`, `skills/external-tooling`, `run_all.py` tool check | updated | 10 registered, gate counts runnable entries only |
+
+What these bring into ARGUS:
+
+- **Crow-Eye 0.15.2**: Workday view separates AI-agent activity from Other; Signals tab marks programs
+  first seen on the machine and names their Origin. Signers are not checked by the desktop parse.
+- **Kangal**: macOS collection to gzip JSONL; `event_time_desc` records the timestamp source - check it
+  before comparing a Kangal time with a SIEM time.
+- **DFIR-Companion 0.50.0**: CISA KEV context on matched Sigma rules; a badge is triage context, not
+  proof of exploitation. It is a localhost service, so start it yourself and ingest its exports.
+
+Not done here, deliberately: the three suggested experiments need an isolated Windows VM (Crow-Eye), a
+test Mac (Kangal) and a synthetic case in the DFIR-Companion UI. ARGUS is Windows-first, so none of
+those can run unattended in this workspace; the recipes and pass criteria are in the skill and TOOLBOX.
+
+---
+
 ## 2026-12-14 (round 44) - lab reseeded cleanly, S01-4 made citable, all five findings approved
 
 | Change | State | Evidence |

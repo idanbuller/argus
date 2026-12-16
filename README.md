@@ -14,7 +14,7 @@ answer keys.
 | Case spine | `mcp/case/` — stdlib only, no dependencies, no database |
 | Tool surface | **70 tools** across **14 planes** |
 | Skills | **24** playbooks |
-| External binaries | **7** registered and hashed (evtx_dump, juntei, aliens_eye, capa, yara_x, floss, winpmem) |
+| External tools | **10** registered: evtx_dump, juntei, aliens_eye, capa, yara_x, floss, winpmem, dfir_companion, crow_eye, kangal |
 | CI gate | `python run_all.py --skip-heavy` → **28/28** |
 | Hardest proof | NIST CFReDS Hacking Case solved on real evidence — 13/13 published answers, MD5 verified, bundle re-verified offline |
 
@@ -293,7 +293,7 @@ argus/
   skills/            24 playbooks
   evals/             score_case (answer-key) · agent_review (session doctrine) · corpus
   lab/               scenarios, generators, run_scenario.py (CFReDS corpora are downloaded, not committed)
-  tools/             seeding, indexing, scoring, make_preset.py, external binaries (hashed registry)
+  tools/             seeding, indexing, scoring, make_preset.py, external tools (hashed registry)
   docs/              operator guide, agent-run protocol, plan, architecture diagram, progress log
   run_all.py         CI gate
   requirements.txt   optional dependencies (the spine needs none)

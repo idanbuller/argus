@@ -146,6 +146,69 @@
       "safety": "read-only",
       "network_on_run": false,
       "notes": "Requires SeLoadDriverPrivilege (elevated). Signed driver. Output is a raw physical memory image."
+    },
+    {
+      "id": "crow_eye",
+      "title": "Crow-Eye 0.15.2 - Windows Forensics Engine",
+      "homepage": "https://github.com/Ghassan-elsman/Crow-Eye",
+      "purpose": "Windows forensic reconstruction from a live host, a forensic image (E01/VHDX/VMDK/raw) or a Velociraptor/KAPE/EDR collection: Prefetch, MFT/USN, Registry, Event Logs, AmCache/ShimCache, SRUM, LNK/JumpLists and browser; Workday/UBA and the Correlation Engine.",
+      "kind": "desktop-app",
+      "version": "0.15.2",
+      "url": "https://crow-eye.com/download",
+      "platforms": [
+        "win32"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "requires_confirmation": false,
+      "notes": "Windows 10/11 x64 GUI application (GPL-3.0). Install the MSI from crow-eye.com/download (portable 0.10.1 zip there too). Live analysis needs Administrator; offline analysis of an image or collection leaves the evidence untouched. ARGUS does not launch GUI tools: run Crow-Eye in its own UI, then bring its case exports (CSV/JSON/SQLite) into ARGUS with index_ingest. 0.15.2 adds the Workday view with AI-agent and Other lanes, and the Signals tab that marks every program first seen on the machine and names its Origin; open a row to reach the source records. Signers are not checked on the desktop parse."
+    },
+    {
+      "id": "kangal",
+      "title": "Kangal - macOS forensics collector (DataDog)",
+      "homepage": "https://github.com/DataDog/kangal",
+      "purpose": "Modular macOS incident-response collection (browser, apps, launch items, system) written as gzip-compressed JSONL; event_time_desc records where each timestamp came from, for timeline provenance checks.",
+      "kind": "binary-release",
+      "version": "b96091",
+      "url": "https://github.com/DataDog/kangal/releases/download/vb96091/kangal-darwin-universal.tar.gz",
+      "sha256": "23ed6f7ae87a291768d24982a0aa31393bb4f078d82ac25a72cb5935a72df64f",
+      "asset": "kangal-darwin-universal.tar.gz",
+      "bin_names": [
+        "kangal-darwin-universal",
+        "kangal"
+      ],
+      "probe": [
+        "--help"
+      ],
+      "platforms": [
+        "darwin"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "requires_confirmation": false,
+      "notes": "macOS-only universal binary (Intel + Apple Silicon, Apache-2.0); some sources need root or Full Disk Access. Collect on the Mac, then copy the export: output is .json.gz (or plain JSONL with --no-archive) and event_time_desc names the timestamp source so two timestamps can be compared before joining a timeline. ARGUS is Windows-first, so it does not run the binary here: decompress the JSONL on the analysis host and index_ingest it."
+    },
+    {
+      "id": "dfir_companion",
+      "title": "DFIR-Companion 0.50.0 - localhost triage companion",
+      "homepage": "https://github.com/hasamba/DFIR-Companion",
+      "purpose": "Post-detection triage: imports SIEM/EDR/KAPE/Chainsaw/Hayabusa/Volatility output and browser captures into one timeline with findings, IOCs, a kill chain and reports; 0.50.0 adds CISA KEV context to matched Sigma rules.",
+      "kind": "service",
+      "version": "0.50.0",
+      "url": "https://github.com/hasamba/DFIR-Companion/releases/download/v0.50.0/dfir-companion-v0.50.0-win-x64.zip",
+      "sha256": "3ea7e542286652ae2ed9179f9068738b2df87308246943ae48ff321b1ee11ece",
+      "asset": "dfir-companion-v0.50.0-win-x64.zip",
+      "bin_names": [
+        "dfir-companion.exe"
+      ],
+      "probe": [],
+      "platforms": [
+        "win32"
+      ],
+      "safety": "read-only",
+      "network_on_run": false,
+      "requires_confirmation": false,
+      "notes": "Localhost-only server on http://127.0.0.1:4773/dashboard (AGPL-3.0; Windows zip, Linux AppImage or Docker). It is a browser-UI/service, not a one-shot CLI, so ARGUS does not run it: start dfir-companion.exe yourself, create a case, then export CSV/JSON/Markdown and index_ingest them here. A KEV badge only means a matched Sigma rule names a CVE on CISA KEV - it is not proof the vulnerability was exploited. For the first test use synthetic alerts, no AI provider and no org connectors."
     }
   ]
 }

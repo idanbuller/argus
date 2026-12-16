@@ -72,7 +72,7 @@
   {
     "check": "tool status",
     "ok": true,
-    "note": "installed 7/7"
+    "note": "installed 7/7 runnable tools (10 registered, 3 manual/other-platform)"
   },
   {
     "check": "S12 flight recorder",

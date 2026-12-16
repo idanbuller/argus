@@ -1,4 +1,4 @@
-﻿"""
+"""
 toolbox_core - install, probe and run external tools from one registry.
 
 Design rules that matter for an evidence-handling agent:
@@ -24,6 +24,7 @@ import os
 import shutil
 import subprocess
 import sys
+import tarfile
 import tempfile
 import time
 import urllib.request
@@ -75,25 +76,44 @@ def _module_available(module: str) -> bool:
             sys.path.remove(lib)
 
 
+def _platform_ok(spec: dict) -> bool:
+    """A tool is usable only on the platforms its entry declares (win32, darwin, linux)."""
+    platforms = spec.get("platforms") or []
+    return not platforms or any(sys.platform.startswith(p) for p in platforms)
+
+
+RUNNABLE_KINDS = ("binary-release", "python-module")
+
+
 def status() -> list[dict]:
     reg, inst = load_registry(), installed_map()
     out = []
     for tid, spec in reg.items():
         rec = inst.get(tid) or {}
         bin_path = rec.get("bin")
-        if spec["kind"] == "python-module":
+        kind = spec["kind"]
+        supported = _platform_ok(spec)
+        if kind == "python-module":
             installed = _module_available(spec.get("module", tid))
             shown_bin = rec.get("bin") or "(python -m %s)" % spec.get("module", tid)
+        elif kind == "desktop-app":
+            # GUI applications are installed by the operator, not by the toolbox.
+            installed = False
+            shown_bin = bin_path
         else:
-            installed = bool(bin_path and Path(bin_path).exists())
+            installed = bool(supported and bin_path and Path(bin_path).exists())
             shown_bin = bin_path
         out.append({
             "id": tid,
             "title": spec["title"],
             "purpose": spec["purpose"],
+            "kind": kind,
             "safety": spec["safety"],
             "network_on_run": spec.get("network_on_run", False),
             "requires_confirmation": spec.get("requires_confirmation", False),
+            "platforms": spec.get("platforms") or [],
+            "platform_supported": supported,
+            "runnable": kind in RUNNABLE_KINDS,
             "installed": installed,
             "bin": shown_bin,
             "version": rec.get("version") or spec.get("version"),
@@ -137,7 +157,13 @@ def install(tool_id: str, url: str | None = None, sha256: str = "", version: str
     spec = reg.get(tool_id)
     if not spec:
         raise ToolError(f"unknown tool {tool_id!r}; known: {sorted(reg)}")
-    if spec["kind"] != "binary-release":
+    if not _platform_ok(spec):
+        raise ToolError(f"{tool_id} is declared for {spec.get('platforms')}; this host is {sys.platform}")
+    if spec["kind"] == "desktop-app":
+        raise ToolError(
+            f"{tool_id} is a desktop application: install it from {spec.get('url')} and run it in its own UI. "
+            f"ARGUS does not launch GUI tools; bring its exports in with index_ingest.")
+    if spec["kind"] not in ("binary-release", "service"):
         raise ToolError(
             f"{tool_id} is a {spec['kind']}; install it with the package manager path documented in "
             f"docs/TOOLBOX.md (python -m pip install {spec.get('module', tool_id)} --target <argus>/.pylibs)")
@@ -164,6 +190,14 @@ def install(tool_id: str, url: str | None = None, sha256: str = "", version: str
         if zipfile.is_zipfile(archive):
             with zipfile.ZipFile(archive) as z:
                 z.extractall(target)
+        elif tarfile.is_tarfile(archive):
+            # Kangal ships a .tar.gz universal binary; filter="data" refuses absolute paths,
+            # links and device nodes from the archive.
+            with tarfile.open(archive) as t:
+                try:
+                    t.extractall(target, filter="data")
+                except TypeError:  # Python < 3.12
+                    t.extractall(target)
         else:
             # bare release binary (e.g. evtx_dump ships a single .exe, not a zip)
             name = (spec.get("bin_names") or [Path(url).name])[0]
@@ -191,6 +225,12 @@ def _resolve(tool_id: str) -> tuple[dict, Path]:
     spec = reg.get(tool_id)
     if not spec:
         raise ToolError(f"unknown tool {tool_id!r}; known: {sorted(reg)}")
+    if not _platform_ok(spec):
+        raise ToolError(f"{tool_id} is declared for {spec.get('platforms')}; this host is {sys.platform}")
+    if spec["kind"] == "desktop-app":
+        raise ToolError(
+            f"{tool_id} is a desktop application: run it in its own UI (install from {spec.get('url')}); "
+            f"ARGUS does not launch GUI tools. Bring its CSV/JSON/SQLite exports in with index_ingest.")
     rec = installed_map().get(tool_id) or {}
     path = rec.get("bin")
     if path and Path(path).exists():
@@ -229,6 +269,10 @@ def _is_meta(args: list[str]) -> bool:
 def run(tool_id: str, args: list[str], timeout: int = 300, cwd: str | None = None,
         case_id: str = "", confirm: bool = False) -> dict:
     spec, bin_path = _resolve(tool_id)
+    if spec.get("kind") == "service":
+        raise ToolError(
+            f"{tool_id} is a long-running local service: start it outside the toolbox (see tool_help), "
+            f"then ingest its CSV/JSON/Markdown exports. tool_run is for one-shot commands only.")
     if spec.get("requires_confirmation") and not confirm and not _is_meta(args):
         raise ToolError(f"{tool_id} uses the network and needs confirm=true plus an explicit rationale")
     argv = _argv(spec, bin_path, _check_args(args))
@@ -277,6 +321,17 @@ def run(tool_id: str, args: list[str], timeout: int = 300, cwd: str | None = Non
 
 
 def probe(tool_id: str) -> dict:
+    spec = load_registry().get(tool_id)
+    if spec and spec.get("kind") == "service":
+        if not _platform_ok(spec):
+            raise ToolError(f"{tool_id} is declared for {spec.get('platforms')}; this host is {sys.platform}")
+        rec = installed_map().get(tool_id) or {}
+        path = rec.get("bin")
+        if path and Path(path).exists():
+            return {"tool": tool_id, "ok": True, "skipped": "service",
+                    "output": "binary installed; start it manually (see tool_help) - it is a server, not a CLI",
+                    "bin": str(path)}
+        raise ToolError(f"{tool_id} is not installed. Run tool_install with its asset URL first.")
     spec, bin_path = _resolve(tool_id)
     argv = _argv(spec, bin_path, spec.get("probe", ["--version"]))
     env = {**os.environ, "NO_COLOR": "1", "PYTHONIOENCODING": "utf-8"}

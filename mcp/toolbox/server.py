@@ -42,6 +42,25 @@ RECIPES = {
         "<username> --correlate --domains         cluster + domain check",
         "serve                                    its own MCP server (optional)",
     ],
+    "crow_eye": [
+        "install the MSI from https://crow-eye.com/download (0.15.2) and run it as Administrator for live collection",
+        "new case -> select the image / collected folder / live host -> parse -> Workday or Correlation Engine",
+        "Signals tab: first-seen program, its Origin and Steps; open a row to reach the source records",
+        "export the case as CSV/JSON/SQLite, then index_ingest the export in ARGUS (GUI tools are not launched by tool_run)",
+    ],
+    "kangal": [
+        "macOS only: tar -xzf kangal-darwin-universal.tar.gz; xattr -d com.apple.quarantine kangal-darwin-universal; ./kangal --help",
+        "kangal list   |   kangal list chrome",
+        "kangal collect --modules chrome,vscode_extensions,launch_items --no-archive",
+        "output is gzip JSONL: decompress and index_ingest the .jsonl on the ARGUS host",
+        "check event_time_desc on a row before comparing its time with a SIEM timestamp",
+    ],
+    "dfir_companion": [
+        "start dfir-companion.exe (or the Linux AppImage / compose stack); dashboard http://127.0.0.1:4773/dashboard",
+        "create a case, import CSV/JSON alerts or use the browser extension, then export CSV/JSON/Markdown reports",
+        "index_ingest the export in ARGUS; keep the localhost bind and no AI/connectors for synthetic-only tests",
+        "a KEV badge means a matched Sigma rule names a CISA KEV CVE - triage context, not proof of exploitation",
+    ],
 }
 
 
