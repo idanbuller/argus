@@ -262,6 +262,15 @@ findings approved by a human with per-finding notes.
 
 ---
 
+## Showcase
+
+[**Crow-Eye 0.15.2 — what was new on this machine, and where it came from**](docs/showcases/crow-eye/README.md)
+is a reproducible 15-minute walkthrough on an isolated Windows VM: record a benign install window with
+[`record-install.ps1`](docs/showcases/crow-eye/record-install.ps1), read Crow-Eye's **Signals** row
+(First seen, Origin, Steps), open it back to the source records, then bring the export into ARGUS with a
+citation-gated prompt. It includes pass criteria and the honest limits (signers not checked, Origin can be
+`unknown`).
+
 ## Two case stores (read this before you wonder where a case went)
 
 | Store | Written by | Seen by an ARGUS session |

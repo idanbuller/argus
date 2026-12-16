@@ -4,6 +4,19 @@ Append-only. One entry per working session.
 
 ---
 
+## 2026-12-16 (round 46) - Crow-Eye showcase page + install-truth helper
+
+| Addition | State | Evidence |
+|---|---|---|
+| `docs/showcases/crow-eye/README.md` - Workday/Signals showcase, 15-minute isolated-VM protocol, pass criteria, ARGUS ingest prompt | written | docs index + README Showcase section |
+| `docs/showcases/crow-eye/record-install.ps1` - records before/after UTC window, host/OS, installer SHA-256 | tested | run twice on this host with a dummy app name; JSON verified |
+| `docs/README.md`, `README.md`, `docs/TOOLBOX.md` | linked | - |
+
+Not run: the Crow-Eye GUI steps themselves - the MSI is behind an email-verification form, live parsing
+needs elevation and an isolated VM. The page is explicit about that rather than inventing a result.
+
+---
+
 ## 2026-12-16 (round 45) - three new external tools onboarded: Crow-Eye, Kangal, DFIR-Companion
 
 | Addition | State | Evidence |

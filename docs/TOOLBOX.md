@@ -32,7 +32,8 @@ Workday view separates **AI agent** activity from Other, and the **Signals** tab
 seen on the machine and names each one's Origin (browser host, mark of the web, mail attachment,
 archive, installer). Signers are not checked by the desktop parse — say so when relying on an Origin.
 ARGUS does not launch GUI tools: run Crow-Eye in its own UI, then bring its case exports
-(CSV/JSON/SQLite) into ARGUS with `index_ingest`.
+(CSV/JSON/SQLite) into ARGUS with `index_ingest`. Full walkthrough and pass criteria:
+[showcases/crow-eye](showcases/crow-eye/README.md).
 
 *First validation (isolated Windows VM, no org data):* install a harmless app at a known time, parse
 the host or collection, confirm it appears as first seen with the expected Origin, and open the

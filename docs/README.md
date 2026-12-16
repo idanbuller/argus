@@ -15,6 +15,12 @@ Start with the top-level [README](../README.md). These pages go deeper.
 | [THREAT-MODEL.md](THREAT-MODEL.md) | What can go wrong: prompt injection from evidence, tool abuse, data egress |
 | [AD-LAB.md](AD-LAB.md) | Optional Active Directory lab for the identity plane |
 
+## Showcases
+
+| Walkthrough | What it demonstrates |
+|---|---|
+| [showcases/crow-eye/README.md](showcases/crow-eye/README.md) | Crow-Eye 0.15.2: Workday / Signals first-seen and Origin, on an isolated Windows VM, with a ground-truth install window and ARGUS ingest |
+
 ## Reference and history
 
 | Doc | What it is |
